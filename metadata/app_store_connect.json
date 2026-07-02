@@ -3,7 +3,8 @@
   "subtitle": "ふたりの写真がホーム画面に届く",
   "primaryLocale": "ja-JP",
   "bundleId": "com.doyoubelieveinfate.pitto",
-  "sku": "pitto-ios-2026",
+  "appleId": "6786603001",
+  "sku": "pitto-ios-1",
   "category": "PHOTO_AND_VIDEO",
   "contentRightsDeclaration": "DOES_NOT_USE_THIRD_PARTY_CONTENT",
   "supportEmail": "support@yukimorikawa.com",
@@ -31,4 +32,3 @@
   ],
   "reviewNotes": "Full pair sharing requires two iCloud-signed-in iPhones. Create a CKShare invite on device A, accept it on device B, send a photo from A, then add the Pitto widget on B. StoreKit products: pitto.plus.monthly and pitto.plus.yearly. Support contact: support@yukimorikawa.com."
 }
-

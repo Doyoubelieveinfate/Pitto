@@ -133,7 +133,7 @@ def configure_common(target)
     settings["SWIFT_VERSION"] = "6.0"
     settings["ENABLE_USER_SCRIPT_SANDBOXING"] = "YES"
     settings["CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED"] = "YES"
-    settings["DEVELOPMENT_TEAM"] = ""
+    settings["DEVELOPMENT_TEAM"] = "YCWQR39M6L"
     settings["CODE_SIGN_STYLE"] = "Automatic"
     settings["ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS"] = "YES"
   end
@@ -152,6 +152,7 @@ app_target.build_configurations.each do |config|
   settings["PRODUCT_NAME"] = "Pitto"
   settings["GENERATE_INFOPLIST_FILE"] = "NO"
   settings["SUPPORTED_PLATFORMS"] = "iphoneos iphonesimulator"
+  settings["TARGETED_DEVICE_FAMILY"] = "1"
   settings["SUPPORTS_MACCATALYST"] = "NO"
 end
 

@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "A33A31194DCFF3E2EE1E7875"
+               BlueprintIdentifier = "C1A7D5998FE38F8453B8E143"
                BuildableName = "Pitto.app"
                BlueprintName = "Pitto"
                ReferencedContainer = "container:Pitto.xcodeproj">
@@ -28,7 +28,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "35441E77ED6976A7919D040A"
+               BlueprintIdentifier = "CCE249F9091DDFD82ACC4C8E"
                BuildableName = "PittoWidgetExtension.appex"
                BlueprintName = "PittoWidgetExtension"
                ReferencedContainer = "container:Pitto.xcodeproj">
@@ -42,7 +42,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "BE3768CBF6C4E0F725D3D5D5"
+               BlueprintIdentifier = "8B6F545632F83B1A3F906526"
                BuildableName = "PittoNotificationService.appex"
                BlueprintName = "PittoNotificationService"
                ReferencedContainer = "container:Pitto.xcodeproj">
@@ -58,7 +58,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A33A31194DCFF3E2EE1E7875"
+            BlueprintIdentifier = "C1A7D5998FE38F8453B8E143"
             BuildableName = "Pitto.app"
             BlueprintName = "Pitto"
             ReferencedContainer = "container:Pitto.xcodeproj">
@@ -69,7 +69,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "0D938A2D0B284CBC4D33723F"
+               BlueprintIdentifier = "84F35BF0C72CA0CE7639CF01"
                BuildableName = "PittoTests.xctest"
                BlueprintName = "PittoTests"
                ReferencedContainer = "container:Pitto.xcodeproj">
@@ -79,7 +79,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "7A211D1D49CEC7D1F5958AA6"
+               BlueprintIdentifier = "0A8A39DB9DD51A0EA89D43D9"
                BuildableName = "PittoUITests.xctest"
                BlueprintName = "PittoUITests"
                ReferencedContainer = "container:Pitto.xcodeproj">
@@ -101,7 +101,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A33A31194DCFF3E2EE1E7875"
+            BlueprintIdentifier = "C1A7D5998FE38F8453B8E143"
             BuildableName = "Pitto.app"
             BlueprintName = "Pitto"
             ReferencedContainer = "container:Pitto.xcodeproj">
@@ -118,7 +118,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "A33A31194DCFF3E2EE1E7875"
+            BlueprintIdentifier = "C1A7D5998FE38F8453B8E143"
             BuildableName = "Pitto.app"
             BlueprintName = "Pitto"
             ReferencedContainer = "container:Pitto.xcodeproj">

@@ -7,119 +7,119 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		003B500FDBF2F2956D91ED30 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 309E74CF7DFD06BAA675D8E6 /* Foundation.framework */; };
-		033900BB73EEDD67FFBFF219 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E86D13BEB013AB167BFACFFC /* RootView.swift */; };
-		08544855AE897CC4B3549991 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD3CAA3C3C07D1EAC216B1CF /* DesignSystem.swift */; };
-		1052CC386A1CFD9A1FC66D49 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = DD3CAA3C3C07D1EAC216B1CF /* DesignSystem.swift */; };
-		14D92C14F973DB8954A87E2F /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4DD18BEF34FD180A558221 /* WidgetSnapshot.swift */; };
-		18CEAE594CBD227159343E98 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 9A83C9EB9D6EC0BE95566573 /* InfoPlist.strings */; };
-		1BB8B06C22114A6B0297A872 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E86D13BEB013AB167BFACFFC /* RootView.swift */; };
-		1BFADF4BCB2460E7DE7F1611 /* MainPagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF178C768ED244E66547E0D9 /* MainPagerView.swift */; };
-		1F5FB18949316C84B9108B60 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = FAC97E5A90481F2CE6A93B39 /* InfoPlist.strings */; };
-		222A425EC17D75DD04C515ED /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 309E74CF7DFD06BAA675D8E6 /* Foundation.framework */; };
-		23E0364F0A8E9F2286F39BBC /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 56A34EB40C1223CC94FD0687 /* Localizable.strings */; };
-		250F3B87BCA902AC65549CFC /* TwoSecondVideoCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13A663DD76CA0E32A942CB21 /* TwoSecondVideoCaptureView.swift */; };
-		267ABC1F0B5580F2CADABB3E /* PairSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8668925B0F6FBA5B8ABB96C3 /* PairSetupView.swift */; };
-		2719766D5D4CEB6AF25B8CC9 /* BusinessRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F950DD0F65EC52FEC0D3923 /* BusinessRules.swift */; };
-		27413AE91788DA3FC7198BA3 /* MonthlyReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1B66ED00FCAC3C52BC1CDCF /* MonthlyReportView.swift */; };
-		29E67086FC0B3A332A03D002 /* AdsIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CC26D0AF9CA8520DF644DB4 /* AdsIntegration.swift */; };
-		2A91F9050C0F3B86F630D7D6 /* AnniversarySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D2D1098CB1750B0F162BFC /* AnniversarySettingsView.swift */; };
-		2B75F0806FEC9A303224E76C /* TwoSecondVideoCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13A663DD76CA0E32A942CB21 /* TwoSecondVideoCaptureView.swift */; };
-		31241AD3288A048E387F14D1 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F73929EDE3281F223C6C63A0 /* OnboardingView.swift */; };
-		3810EA3CB44D07DD685CA674 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = D3B0852845DE70ED2971D12F /* PrivacyInfo.xcprivacy */; };
-		38D968C27FD58303A8DC681D /* WidgetSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72C2FAE082E2186DAFCDDCD3 /* WidgetSnapshotTests.swift */; };
-		3CAC3D1341075B61AFB8C142 /* CameraHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 966AB8F5419E799F003714D9 /* CameraHomeView.swift */; };
-		405550F9573AF43D36461B0B /* GroupManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 311A6DECB2ED0E901BF40941 /* GroupManagementView.swift */; };
-		51812397876F5605193B5B81 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78770FA01864DD94DFF5C4E6 /* PaywallView.swift */; };
-		52580DD0AFAE93DC54B7B617 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 0222202E1A59C08EDDD23174 /* Localizable.strings */; };
-		5294BAA61EF79E9183FB2D74 /* PittoModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53F1973CCA4610E187FC31D1 /* PittoModels.swift */; };
-		5651D2CE0098D800974F5389 /* BusinessRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F950DD0F65EC52FEC0D3923 /* BusinessRules.swift */; };
-		56AC505E80220BB743FC4635 /* PhotoEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF4F310F48CDBF5C814CBEE /* PhotoEditorView.swift */; };
-		571A5A114CB9E2401266313F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 309E74CF7DFD06BAA675D8E6 /* Foundation.framework */; };
-		59CE0E15CEA6496F55A9DBE6 /* CameraHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 966AB8F5419E799F003714D9 /* CameraHomeView.swift */; };
-		5B5384A9695B5675AC417BC6 /* BusinessRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F950DD0F65EC52FEC0D3923 /* BusinessRules.swift */; };
-		608C6C8330D8924BCFDD0435 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6396C5A9CF55174BB76B0B52 /* HistoryView.swift */; };
-		63014BBEBB6754594BF8351B /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BBA98743B68DDBC51819D8A /* SettingsView.swift */; };
-		66E7472A5EE70E7DC1C2A626 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4DD18BEF34FD180A558221 /* WidgetSnapshot.swift */; };
-		6CD83C0875F291EAC9BF457F /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78770FA01864DD94DFF5C4E6 /* PaywallView.swift */; };
-		71CC919E969970B119EB49F9 /* PairSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8668925B0F6FBA5B8ABB96C3 /* PairSetupView.swift */; };
-		7A1151A178A6E5D791E8E1FB /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A2CEF081D349F5063A6661 /* NotificationService.swift */; };
-		7D534F86735F9D30D72DA534 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 008898B4C0F9750D52AB57FD /* Localizable.strings */; };
-		88E10A436F24756739ADF2DB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 309E74CF7DFD06BAA675D8E6 /* Foundation.framework */; };
-		8DDA7E00266E2649E1449946 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 28A4357AA7A1256F6971DB54 /* Assets.xcassets */; };
-		8F66C84BFFC875E53591C431 /* PittoWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B34D5E83B6D222FB69F49BE4 /* PittoWidget.swift */; };
-		918A03ACB7C11E4062EFEDD9 /* PittoConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = D24108FF47EAF2E2C1BB65E1 /* PittoConstants.swift */; };
-		922CAB1D62505E5C74D7729E /* GroupManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 311A6DECB2ED0E901BF40941 /* GroupManagementView.swift */; };
-		98D3474E3E49534CF9F51C76 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 518B22A7B683D2862662B6ED /* InfoPlist.strings */; };
-		A21ECF658D71142B88513C97 /* PhotoEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BF4F310F48CDBF5C814CBEE /* PhotoEditorView.swift */; };
-		A2AEAD0AA974AA54DF0A5492 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BBA98743B68DDBC51819D8A /* SettingsView.swift */; };
-		A6048BFD23792A7E4F9CAAC5 /* ThemeGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0244AF5B742DFB50AF00C9F /* ThemeGalleryView.swift */; };
-		B28F70645D187CBE5B95A38F /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F4DD18BEF34FD180A558221 /* WidgetSnapshot.swift */; };
-		B6597D76004BF4D7F9A94AB4 /* PittoConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = D24108FF47EAF2E2C1BB65E1 /* PittoConstants.swift */; };
-		B7CD08295D7DA81EF6F5A794 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 046EBE83AE6B87D760099298 /* AppState.swift */; };
-		B8D86F29CFD5F3AB82BD5EFB /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 046EBE83AE6B87D760099298 /* AppState.swift */; };
-		BB7D9A6F2986669A0A8A2CC7 /* PittoConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = D24108FF47EAF2E2C1BB65E1 /* PittoConstants.swift */; };
-		BBE6C745EED1702B3444578C /* PittoWidgetExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = D81AC54534C0E89F5F3171BE /* PittoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		C350B639145D713837696E26 /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = A92E4E0902810B9379C2005F /* AppServices.swift */; };
-		C3AD26B0CB702CF78C4E7CA6 /* AnniversarySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20D2D1098CB1750B0F162BFC /* AnniversarySettingsView.swift */; };
-		C4ABBC8FF5ABB52A73865268 /* PittoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FD2982C7E6BE768304C2B3A /* PittoApp.swift */; };
-		C706B87D6F3557AE576645C3 /* PittoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 64C96BE893F4F92C73AC927C /* PittoUITests.swift */; };
-		DA6B039E1D3B3D181B4CA52D /* PittoModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 53F1973CCA4610E187FC31D1 /* PittoModels.swift */; };
-		DB22413353AB06774D832008 /* AdsIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CC26D0AF9CA8520DF644DB4 /* AdsIntegration.swift */; };
-		DE5A7C02BAA176E9E3D53DA4 /* MonthlyReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1B66ED00FCAC3C52BC1CDCF /* MonthlyReportView.swift */; };
-		E218CFC90A2054F80ADB1DFD /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 309E74CF7DFD06BAA675D8E6 /* Foundation.framework */; };
-		E8118253DFE799AE21CAE716 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6396C5A9CF55174BB76B0B52 /* HistoryView.swift */; };
-		EA161E6CCE0043B8620935B8 /* MainPagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF178C768ED244E66547E0D9 /* MainPagerView.swift */; };
-		EC11711A25703EA015E8F385 /* BusinessRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2C45438940C0B3A7F1504259 /* BusinessRulesTests.swift */; };
-		EF2E708ED5A7B76DB7A1596D /* ThemeGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0244AF5B742DFB50AF00C9F /* ThemeGalleryView.swift */; };
-		EFA8B216921624C582A163ED /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F73929EDE3281F223C6C63A0 /* OnboardingView.swift */; };
-		F11BE42732BA15E00FB864B4 /* PittoNotificationService.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 98D3BFB1AB13A8375A889470 /* PittoNotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		F856D0FDB93AB0820B1251E3 /* PittoWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C1698BC08DB6147E0DE2CD /* PittoWidgetBundle.swift */; };
-		FAA233187C850024ED009C1F /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = A92E4E0902810B9379C2005F /* AppServices.swift */; };
-		FAA91B4A2C903458824A17AF /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 155B87E05E5B6C824908D2EB /* InfoPlist.strings */; };
-		FB408A2A7BD1B6BC5055B75A /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 2D2B408A9D26B532BEAE6DE5 /* Localizable.strings */; };
+		02D92B4C5DB50BDC88F41712 /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95D602E877D7A37B493939AA /* AppServices.swift */; };
+		09E974D4FAE701EA53A5FECD /* PittoModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA970BB49321D198C2FCA4BA /* PittoModels.swift */; };
+		09FD7616A5AB0774FEB5EFC8 /* WidgetSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D816E8E1682935BC28A1D63 /* WidgetSnapshotTests.swift */; };
+		0D95B9CF7B9AC5CA508A07E5 /* PhotoEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816C4EBEFD8F0491812C01E0 /* PhotoEditorView.swift */; };
+		103ACA7EF2D835078FE4700D /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1F7BA0D4DA2C8F83DDF51FE /* WidgetSnapshot.swift */; };
+		14F258A0E9019128F7B2B4A3 /* PittoWidgetExtension.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 41124AA2EFDF974836ED4AFB /* PittoWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		153CCBE26EB8489585138184 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DF4D65E10F86DB0C9F51C277 /* Foundation.framework */; };
+		1546A853D875493E6DA4F9B6 /* PittoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D3C9328669D181281201C7 /* PittoApp.swift */; };
+		1E6EEFC3E73C215FB85B436B /* AnniversarySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B79DC59582C8788FE9C616D1 /* AnniversarySettingsView.swift */; };
+		1EFDF47C68076AE7D616CE3F /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 2CB8940D1D258B94D89B0F9D /* InfoPlist.strings */; };
+		241CF2AD03B7804552F5AD59 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2F55177BF4952663C52CB6 /* RootView.swift */; };
+		24E7987117249E22365EECFF /* BusinessRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76423D8033CA90A85AB26242 /* BusinessRules.swift */; };
+		258DABF0DFEB1A5865C7F85B /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = B39F94F0C0C74C5BBE93E5A5 /* InfoPlist.strings */; };
+		2EF2B72261CDFEED35DA699E /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9E92C11B498A13CBC0F2AF4 /* NotificationService.swift */; };
+		310CF297C0CF33CDAAF89484 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 02EA317A42D770545FE108C5 /* Localizable.strings */; };
+		327CFF1F7B253B3D71D63131 /* PittoConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 311E26DACB90E4D71F79B3C8 /* PittoConstants.swift */; };
+		32F76BBC65E1DEB453A2462D /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A505DFCE6DBF1EF653C27D /* DesignSystem.swift */; };
+		368519FF62D3C295161C10A2 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 2F88C1E7C47122414145778E /* Localizable.strings */; };
+		37232CB66804B28D320141FF /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1F7BA0D4DA2C8F83DDF51FE /* WidgetSnapshot.swift */; };
+		3AD172315DD1C8EC8002DF49 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DF4D65E10F86DB0C9F51C277 /* Foundation.framework */; };
+		3FB5896506E1B029108B4C38 /* AdsIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF1733FC5344BE0836C61A5 /* AdsIntegration.swift */; };
+		40B32DDA959361894B440236 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 646F0AA355645F41A0E7CF13 /* InfoPlist.strings */; };
+		425D7D971DA42C6A9C379336 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = ED4F91C76A53E7B7B06F860A /* Localizable.strings */; };
+		5028A3092CA4E5F20BDE1DE1 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 767C613234CADA8888468C5F /* InfoPlist.strings */; };
+		539EFFAA90D2C9D36638300C /* MonthlyReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9813ADC4ABA28D7464CAB7E0 /* MonthlyReportView.swift */; };
+		55526C5BC7D0D723B5CC3635 /* AnniversarySettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B79DC59582C8788FE9C616D1 /* AnniversarySettingsView.swift */; };
+		62751697743E2B3F44045F1E /* BusinessRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76423D8033CA90A85AB26242 /* BusinessRules.swift */; };
+		63091B510F9B49A23255A4C8 /* PittoConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 311E26DACB90E4D71F79B3C8 /* PittoConstants.swift */; };
+		650FB367CC13BAA205E8CDFC /* PhotoEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 816C4EBEFD8F0491812C01E0 /* PhotoEditorView.swift */; };
+		6A5ADA5D30142C93D039DB9F /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C79827CBDBDA166B96A546 /* SettingsView.swift */; };
+		6BAD164B7A0FCCEDEAC6934A /* BusinessRulesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 481385B9F7C1F1ED1E500ECA /* BusinessRulesTests.swift */; };
+		6CDF451938E9664402B06177 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 29BE3964BA0131EC3BF55868 /* Assets.xcassets */; };
+		7255DB861570A178002915DB /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A35A42E5DF8074599C21DB82 /* HistoryView.swift */; };
+		784AD7B444B4224DFC26B445 /* GroupManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD42FF277709B002F7A94923 /* GroupManagementView.swift */; };
+		7CF77DEF89139FF6FBE5E73D /* PairSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F38777165BFDDBE49BE7B18 /* PairSetupView.swift */; };
+		7DE658D886C2257361B3D2BB /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA2F55177BF4952663C52CB6 /* RootView.swift */; };
+		80DCE2740FD5C9F82970B7CF /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A35A42E5DF8074599C21DB82 /* HistoryView.swift */; };
+		81E68803BED7773C7A369FAF /* PittoNotificationService.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 5221ABF7E3A822FA40BB3D7D /* PittoNotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		861F888BCE40D496A97A1816 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = DF4F6A21BC1EAC41950B9DC4 /* PrivacyInfo.xcprivacy */; };
+		879282C148313A5174C23769 /* TwoSecondVideoCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBB3CBED14D3CEAA687D02EA /* TwoSecondVideoCaptureView.swift */; };
+		8C10EF91281099C842704906 /* MainPagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0C7C512B1CF519A9C2AFD2A /* MainPagerView.swift */; };
+		91C9FDD1D499A15758BB03BE /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DF4D65E10F86DB0C9F51C277 /* Foundation.framework */; };
+		97C7EE1AF47E71438441761E /* TwoSecondVideoCaptureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CBB3CBED14D3CEAA687D02EA /* TwoSecondVideoCaptureView.swift */; };
+		9BA3A80BC901607023A04590 /* WidgetSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1F7BA0D4DA2C8F83DDF51FE /* WidgetSnapshot.swift */; };
+		9C18DEB7C26BAB2E99772180 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68DF2F642BD444E145F245DB /* OnboardingView.swift */; };
+		9CC37766D8264FF86080586F /* MonthlyReportView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9813ADC4ABA28D7464CAB7E0 /* MonthlyReportView.swift */; };
+		9E4DF5AFC858E49B71CCFF7B /* CameraHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28A8BFB854C02113B0EA1E7C /* CameraHomeView.swift */; };
+		A4201464973A4798B79F3B95 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DF4D65E10F86DB0C9F51C277 /* Foundation.framework */; };
+		A5C064BFE20A89C07DF633A2 /* ThemeGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44735000E53FBA19440189CF /* ThemeGalleryView.swift */; };
+		A674B96E45353C8096FC7BB8 /* PittoConstants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 311E26DACB90E4D71F79B3C8 /* PittoConstants.swift */; };
+		BB52495D0F1807F8FB14590C /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8C79827CBDBDA166B96A546 /* SettingsView.swift */; };
+		BC64CD9720E23F26BD02E2A5 /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95D602E877D7A37B493939AA /* AppServices.swift */; };
+		BDC00AB3BB287582271FD1D7 /* PittoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC2EF44A9F4D4702EE0E212F /* PittoUITests.swift */; };
+		BFDD1F07B77F267045B65580 /* ThemeGalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44735000E53FBA19440189CF /* ThemeGalleryView.swift */; };
+		C6570E3196B1B303289397D1 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC30DE04ADD959124BE9EA0D /* PaywallView.swift */; };
+		CFE312E7D387454766C3D039 /* PittoModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = DA970BB49321D198C2FCA4BA /* PittoModels.swift */; };
+		D1E882F90C0A65E8535AD239 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C97118AE4EAF404D59A05370 /* AppState.swift */; };
+		D439A7DADBD1CA69058518A4 /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 7A9C08729734CDFC342354E3 /* Localizable.strings */; };
+		D6A51B89319CFB74522EAC4C /* PittoWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = C325E421D2321E62B58C7770 /* PittoWidget.swift */; };
+		D7E49FFC0518DE8E0685C4C2 /* BusinessRules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 76423D8033CA90A85AB26242 /* BusinessRules.swift */; };
+		DD9E73CC2A99864C71BD925D /* CameraHomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28A8BFB854C02113B0EA1E7C /* CameraHomeView.swift */; };
+		E9B24B1BB499CAF1A2E619DB /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC30DE04ADD959124BE9EA0D /* PaywallView.swift */; };
+		EE791BA4B6BB6E7AA992268F /* AdsIntegration.swift in Sources */ = {isa = PBXBuildFile; fileRef = DEF1733FC5344BE0836C61A5 /* AdsIntegration.swift */; };
+		F186B1F4BA774A8B8508846E /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = C97118AE4EAF404D59A05370 /* AppState.swift */; };
+		F2E741A3F07A094AD4488042 /* PairSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F38777165BFDDBE49BE7B18 /* PairSetupView.swift */; };
+		F3147107FB16B61B08E4859D /* GroupManagementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD42FF277709B002F7A94923 /* GroupManagementView.swift */; };
+		F68B5F2C94E99D1DEE77305C /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68DF2F642BD444E145F245DB /* OnboardingView.swift */; };
+		F94EDE5C68F9F139F61415C3 /* MainPagerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D0C7C512B1CF519A9C2AFD2A /* MainPagerView.swift */; };
+		FAFCB5038D096C89C23255A7 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = DF4D65E10F86DB0C9F51C277 /* Foundation.framework */; };
+		FCA2CC832FC0A867F62986B9 /* PittoWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D0470DB17C6FFB57F46A5AF /* PittoWidgetBundle.swift */; };
+		FE014ED52359A9B94E3D6B9F /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26A505DFCE6DBF1EF653C27D /* DesignSystem.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		510FC11C0C6F96F9A239CED1 /* PBXContainerItemProxy */ = {
+		1237C17DC03A1AC1B1B75A1F /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = F409DF96854CE5708EAB2AC8 /* Project object */;
+			containerPortal = 27291300D08DFCF802BC5DD8 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = A33A31194DCFF3E2EE1E7875;
+			remoteGlobalIDString = C1A7D5998FE38F8453B8E143;
 			remoteInfo = Pitto;
 		};
-		8E3794421E1920E22BE7A6CC /* PBXContainerItemProxy */ = {
+		5DB3C7B22549CF903CFEB1FC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = F409DF96854CE5708EAB2AC8 /* Project object */;
+			containerPortal = 27291300D08DFCF802BC5DD8 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = BE3768CBF6C4E0F725D3D5D5;
+			remoteGlobalIDString = 8B6F545632F83B1A3F906526;
 			remoteInfo = PittoNotificationService;
 		};
-		AC319AD20124165490DE582A /* PBXContainerItemProxy */ = {
+		6AF02D3DCC25F2D2DCA4DD06 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = F409DF96854CE5708EAB2AC8 /* Project object */;
+			containerPortal = 27291300D08DFCF802BC5DD8 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = A33A31194DCFF3E2EE1E7875;
-			remoteInfo = Pitto;
-		};
-		E8F2948661F87EF1B93114C8 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = F409DF96854CE5708EAB2AC8 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = 35441E77ED6976A7919D040A;
+			remoteGlobalIDString = CCE249F9091DDFD82ACC4C8E;
 			remoteInfo = PittoWidgetExtension;
+		};
+		8A124BCF5EC040F8A06C4DAE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 27291300D08DFCF802BC5DD8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C1A7D5998FE38F8453B8E143;
+			remoteInfo = Pitto;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		2D8E69392ECFD9D27FB244F7 /* Embed App Extensions */ = {
+		B8B8B4872805B14AAD22FEB3 /* Embed App Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				BBE6C745EED1702B3444578C /* PittoWidgetExtension.appex in Embed App Extensions */,
-				F11BE42732BA15E00FB864B4 /* PittoNotificationService.appex in Embed App Extensions */,
+				14F258A0E9019128F7B2B4A3 /* PittoWidgetExtension.appex in Embed App Extensions */,
+				81E68803BED7773C7A369FAF /* PittoNotificationService.appex in Embed App Extensions */,
 			);
 			name = "Embed App Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -127,319 +127,282 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		008898B4C0F9750D52AB57FD /* Localizable.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = "PittoApp/zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
-		0222202E1A59C08EDDD23174 /* Localizable.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = PittoApp/en.lproj/Localizable.strings; sourceTree = "<group>"; };
-		046EBE83AE6B87D760099298 /* AppState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppState.swift; path = PittoApp/AppState.swift; sourceTree = "<group>"; };
-		0BF4F310F48CDBF5C814CBEE /* PhotoEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhotoEditorView.swift; path = PittoApp/PhotoEditorView.swift; sourceTree = "<group>"; };
-		0CC26D0AF9CA8520DF644DB4 /* AdsIntegration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AdsIntegration.swift; path = PittoApp/AdsIntegration.swift; sourceTree = "<group>"; };
-		13A663DD76CA0E32A942CB21 /* TwoSecondVideoCaptureView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TwoSecondVideoCaptureView.swift; path = PittoApp/TwoSecondVideoCaptureView.swift; sourceTree = "<group>"; };
-		155B87E05E5B6C824908D2EB /* InfoPlist.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = PittoApp/en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		193B2CEEFE0479AC56E67548 /* PittoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PittoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		20D2D1098CB1750B0F162BFC /* AnniversarySettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnniversarySettingsView.swift; path = PittoApp/AnniversarySettingsView.swift; sourceTree = "<group>"; };
-		28A4357AA7A1256F6971DB54 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = PittoApp/Assets.xcassets; sourceTree = "<group>"; };
-		2C45438940C0B3A7F1504259 /* BusinessRulesTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BusinessRulesTests.swift; path = PittoTests/BusinessRulesTests.swift; sourceTree = "<group>"; };
-		2D2B408A9D26B532BEAE6DE5 /* Localizable.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = PittoApp/ja.lproj/Localizable.strings; sourceTree = "<group>"; };
-		309E74CF7DFD06BAA675D8E6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		311A6DECB2ED0E901BF40941 /* GroupManagementView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GroupManagementView.swift; path = PittoApp/GroupManagementView.swift; sourceTree = "<group>"; };
-		41C1698BC08DB6147E0DE2CD /* PittoWidgetBundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoWidgetBundle.swift; path = PittoWidgetExtension/PittoWidgetBundle.swift; sourceTree = "<group>"; };
-		518B22A7B683D2862662B6ED /* InfoPlist.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = PittoApp/ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		53F1973CCA4610E187FC31D1 /* PittoModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoModels.swift; path = PittoApp/PittoModels.swift; sourceTree = "<group>"; };
-		56A34EB40C1223CC94FD0687 /* Localizable.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = PittoApp/ko.lproj/Localizable.strings; sourceTree = "<group>"; };
-		60B4115D5C520E2B27B1964F /* Pitto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pitto.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		6396C5A9CF55174BB76B0B52 /* HistoryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HistoryView.swift; path = PittoApp/HistoryView.swift; sourceTree = "<group>"; };
-		64C96BE893F4F92C73AC927C /* PittoUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoUITests.swift; path = PittoUITests/PittoUITests.swift; sourceTree = "<group>"; };
-		68F672F1062D60F96167A2F4 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
-		6F950DD0F65EC52FEC0D3923 /* BusinessRules.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BusinessRules.swift; path = SharedKit/BusinessRules.swift; sourceTree = "<group>"; };
-		72C2FAE082E2186DAFCDDCD3 /* WidgetSnapshotTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WidgetSnapshotTests.swift; path = PittoTests/WidgetSnapshotTests.swift; sourceTree = "<group>"; };
-		78770FA01864DD94DFF5C4E6 /* PaywallView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PaywallView.swift; path = PittoApp/PaywallView.swift; sourceTree = "<group>"; };
-		7FD2982C7E6BE768304C2B3A /* PittoApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoApp.swift; path = PittoApp/PittoApp.swift; sourceTree = "<group>"; };
-		8668925B0F6FBA5B8ABB96C3 /* PairSetupView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PairSetupView.swift; path = PittoApp/PairSetupView.swift; sourceTree = "<group>"; };
-		8BBA98743B68DDBC51819D8A /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = PittoApp/SettingsView.swift; sourceTree = "<group>"; };
-		8F4DD18BEF34FD180A558221 /* WidgetSnapshot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WidgetSnapshot.swift; path = SharedKit/WidgetSnapshot.swift; sourceTree = "<group>"; };
-		966AB8F5419E799F003714D9 /* CameraHomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CameraHomeView.swift; path = PittoApp/CameraHomeView.swift; sourceTree = "<group>"; };
-		98D3BFB1AB13A8375A889470 /* PittoNotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PittoNotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		9A252988F350131866AC4981 /* AppStoreSubmission.md */ = {isa = PBXFileReference; includeInIndex = 1; name = AppStoreSubmission.md; path = docs/AppStoreSubmission.md; sourceTree = "<group>"; };
-		9A83C9EB9D6EC0BE95566573 /* InfoPlist.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = PittoApp/ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
-		A0244AF5B742DFB50AF00C9F /* ThemeGalleryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ThemeGalleryView.swift; path = PittoApp/ThemeGalleryView.swift; sourceTree = "<group>"; };
-		A750356351C7376B7608445A /* PittoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PittoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		A92E4E0902810B9379C2005F /* AppServices.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppServices.swift; path = PittoApp/AppServices.swift; sourceTree = "<group>"; };
-		B1B66ED00FCAC3C52BC1CDCF /* MonthlyReportView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MonthlyReportView.swift; path = PittoApp/MonthlyReportView.swift; sourceTree = "<group>"; };
-		B29F5208DE589940352D0453 /* SpecificationCoverage.md */ = {isa = PBXFileReference; includeInIndex = 1; name = SpecificationCoverage.md; path = docs/SpecificationCoverage.md; sourceTree = "<group>"; };
-		B34D5E83B6D222FB69F49BE4 /* PittoWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoWidget.swift; path = PittoWidgetExtension/PittoWidget.swift; sourceTree = "<group>"; };
-		C2D61F3DF5F0D3860FEC0227 /* ReleaseChecklist.md */ = {isa = PBXFileReference; includeInIndex = 1; name = ReleaseChecklist.md; path = docs/ReleaseChecklist.md; sourceTree = "<group>"; };
-		D24108FF47EAF2E2C1BB65E1 /* PittoConstants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoConstants.swift; path = SharedKit/PittoConstants.swift; sourceTree = "<group>"; };
-		D3B0852845DE70ED2971D12F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = PittoApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		D5A2CEF081D349F5063A6661 /* NotificationService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NotificationService.swift; path = PittoNotificationService/NotificationService.swift; sourceTree = "<group>"; };
-		D81AC54534C0E89F5F3171BE /* PittoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PittoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
-		DD3CAA3C3C07D1EAC216B1CF /* DesignSystem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DesignSystem.swift; path = PittoApp/DesignSystem.swift; sourceTree = "<group>"; };
-		E86D13BEB013AB167BFACFFC /* RootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = PittoApp/RootView.swift; sourceTree = "<group>"; };
-		F73929EDE3281F223C6C63A0 /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OnboardingView.swift; path = PittoApp/OnboardingView.swift; sourceTree = "<group>"; };
-		FAC97E5A90481F2CE6A93B39 /* InfoPlist.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = "PittoApp/zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
-		FF178C768ED244E66547E0D9 /* MainPagerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainPagerView.swift; path = PittoApp/MainPagerView.swift; sourceTree = "<group>"; };
+		02EA317A42D770545FE108C5 /* Localizable.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = PittoApp/ja.lproj/Localizable.strings; sourceTree = "<group>"; };
+		26A505DFCE6DBF1EF653C27D /* DesignSystem.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DesignSystem.swift; path = PittoApp/DesignSystem.swift; sourceTree = "<group>"; };
+		28A8BFB854C02113B0EA1E7C /* CameraHomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = CameraHomeView.swift; path = PittoApp/CameraHomeView.swift; sourceTree = "<group>"; };
+		29BE3964BA0131EC3BF55868 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = PittoApp/Assets.xcassets; sourceTree = "<group>"; };
+		2CB8940D1D258B94D89B0F9D /* InfoPlist.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = PittoApp/ja.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		2F88C1E7C47122414145778E /* Localizable.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = PittoApp/ko.lproj/Localizable.strings; sourceTree = "<group>"; };
+		311E26DACB90E4D71F79B3C8 /* PittoConstants.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoConstants.swift; path = SharedKit/PittoConstants.swift; sourceTree = "<group>"; };
+		3CD7B7DEE44F506ADE21F702 /* PittoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PittoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3F38777165BFDDBE49BE7B18 /* PairSetupView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PairSetupView.swift; path = PittoApp/PairSetupView.swift; sourceTree = "<group>"; };
+		41124AA2EFDF974836ED4AFB /* PittoWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PittoWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		44735000E53FBA19440189CF /* ThemeGalleryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ThemeGalleryView.swift; path = PittoApp/ThemeGalleryView.swift; sourceTree = "<group>"; };
+		44F56E5A4FC038C22C9A0F26 /* SpecificationCoverage.md */ = {isa = PBXFileReference; includeInIndex = 1; name = SpecificationCoverage.md; path = docs/SpecificationCoverage.md; sourceTree = "<group>"; };
+		481385B9F7C1F1ED1E500ECA /* BusinessRulesTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BusinessRulesTests.swift; path = PittoTests/BusinessRulesTests.swift; sourceTree = "<group>"; };
+		4D816E8E1682935BC28A1D63 /* WidgetSnapshotTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WidgetSnapshotTests.swift; path = PittoTests/WidgetSnapshotTests.swift; sourceTree = "<group>"; };
+		5221ABF7E3A822FA40BB3D7D /* PittoNotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PittoNotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		646F0AA355645F41A0E7CF13 /* InfoPlist.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = "PittoApp/zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		68DF2F642BD444E145F245DB /* OnboardingView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = OnboardingView.swift; path = PittoApp/OnboardingView.swift; sourceTree = "<group>"; };
+		76423D8033CA90A85AB26242 /* BusinessRules.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BusinessRules.swift; path = SharedKit/BusinessRules.swift; sourceTree = "<group>"; };
+		767C613234CADA8888468C5F /* InfoPlist.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = PittoApp/ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		7A9C08729734CDFC342354E3 /* Localizable.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = PittoApp/en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		816C4EBEFD8F0491812C01E0 /* PhotoEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PhotoEditorView.swift; path = PittoApp/PhotoEditorView.swift; sourceTree = "<group>"; };
+		95D602E877D7A37B493939AA /* AppServices.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppServices.swift; path = PittoApp/AppServices.swift; sourceTree = "<group>"; };
+		9813ADC4ABA28D7464CAB7E0 /* MonthlyReportView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MonthlyReportView.swift; path = PittoApp/MonthlyReportView.swift; sourceTree = "<group>"; };
+		9D0470DB17C6FFB57F46A5AF /* PittoWidgetBundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoWidgetBundle.swift; path = PittoWidgetExtension/PittoWidgetBundle.swift; sourceTree = "<group>"; };
+		A35A42E5DF8074599C21DB82 /* HistoryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = HistoryView.swift; path = PittoApp/HistoryView.swift; sourceTree = "<group>"; };
+		AC9073ECADF4B9667141271A /* AppStoreSubmission.md */ = {isa = PBXFileReference; includeInIndex = 1; name = AppStoreSubmission.md; path = docs/AppStoreSubmission.md; sourceTree = "<group>"; };
+		B1F7BA0D4DA2C8F83DDF51FE /* WidgetSnapshot.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WidgetSnapshot.swift; path = SharedKit/WidgetSnapshot.swift; sourceTree = "<group>"; };
+		B39F94F0C0C74C5BBE93E5A5 /* InfoPlist.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = InfoPlist.strings; path = PittoApp/en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		B4D3C9328669D181281201C7 /* PittoApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoApp.swift; path = PittoApp/PittoApp.swift; sourceTree = "<group>"; };
+		B79DC59582C8788FE9C616D1 /* AnniversarySettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnniversarySettingsView.swift; path = PittoApp/AnniversarySettingsView.swift; sourceTree = "<group>"; };
+		B7AE2FC19848F107785310D2 /* PittoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PittoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B8C79827CBDBDA166B96A546 /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SettingsView.swift; path = PittoApp/SettingsView.swift; sourceTree = "<group>"; };
+		C325E421D2321E62B58C7770 /* PittoWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoWidget.swift; path = PittoWidgetExtension/PittoWidget.swift; sourceTree = "<group>"; };
+		C97118AE4EAF404D59A05370 /* AppState.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppState.swift; path = PittoApp/AppState.swift; sourceTree = "<group>"; };
+		CBB3CBED14D3CEAA687D02EA /* TwoSecondVideoCaptureView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TwoSecondVideoCaptureView.swift; path = PittoApp/TwoSecondVideoCaptureView.swift; sourceTree = "<group>"; };
+		D0C7C512B1CF519A9C2AFD2A /* MainPagerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainPagerView.swift; path = PittoApp/MainPagerView.swift; sourceTree = "<group>"; };
+		D4E474F0A1FCD6867EE40FC8 /* Pitto.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pitto.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D9E92C11B498A13CBC0F2AF4 /* NotificationService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NotificationService.swift; path = PittoNotificationService/NotificationService.swift; sourceTree = "<group>"; };
+		DA970BB49321D198C2FCA4BA /* PittoModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoModels.swift; path = PittoApp/PittoModels.swift; sourceTree = "<group>"; };
+		DC2EF44A9F4D4702EE0E212F /* PittoUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PittoUITests.swift; path = PittoUITests/PittoUITests.swift; sourceTree = "<group>"; };
+		DEF1733FC5344BE0836C61A5 /* AdsIntegration.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AdsIntegration.swift; path = PittoApp/AdsIntegration.swift; sourceTree = "<group>"; };
+		DF4D65E10F86DB0C9F51C277 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		DF4F6A21BC1EAC41950B9DC4 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; name = PrivacyInfo.xcprivacy; path = PittoApp/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E57ECE65E91D03F297B3535D /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		EA2F55177BF4952663C52CB6 /* RootView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RootView.swift; path = PittoApp/RootView.swift; sourceTree = "<group>"; };
+		EC30DE04ADD959124BE9EA0D /* PaywallView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PaywallView.swift; path = PittoApp/PaywallView.swift; sourceTree = "<group>"; };
+		ED4F91C76A53E7B7B06F860A /* Localizable.strings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = Localizable.strings; path = "PittoApp/zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		FD42FF277709B002F7A94923 /* GroupManagementView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GroupManagementView.swift; path = PittoApp/GroupManagementView.swift; sourceTree = "<group>"; };
+		FF21A664AF16B153863397CA /* ReleaseChecklist.md */ = {isa = PBXFileReference; includeInIndex = 1; name = ReleaseChecklist.md; path = docs/ReleaseChecklist.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		0D54CC11FF75E5800396BFD6 /* Frameworks */ = {
+		4185B9C146AA777E7952B5BA /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E218CFC90A2054F80ADB1DFD /* Foundation.framework in Frameworks */,
+				FAFCB5038D096C89C23255A7 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		11456308F53912B4818C0565 /* Frameworks */ = {
+		4BFFD2F51C46D735FB768453 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				003B500FDBF2F2956D91ED30 /* Foundation.framework in Frameworks */,
+				3AD172315DD1C8EC8002DF49 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		545C8738762DF6989A0E4252 /* Frameworks */ = {
+		6D5BAC2AB104128DEEAB1DA5 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				88E10A436F24756739ADF2DB /* Foundation.framework in Frameworks */,
+				153CCBE26EB8489585138184 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5C2FA4698E2707BACB2957D2 /* Frameworks */ = {
+		A465F7815392BFE24F4F218B /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				222A425EC17D75DD04C515ED /* Foundation.framework in Frameworks */,
+				A4201464973A4798B79F3B95 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		940BC7DABC475502DF4130C1 /* Frameworks */ = {
+		DBDBDB1756F3F21A38AC7F70 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				571A5A114CB9E2401266313F /* Foundation.framework in Frameworks */,
+				91C9FDD1D499A15758BB03BE /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		0AC7CB7B4E6D46C28269A8ED /* PittoTests */ = {
+		1955946B9C26E256EF21ABC5 /* PittoNotificationService */ = {
 			isa = PBXGroup;
 			children = (
-				2C45438940C0B3A7F1504259 /* BusinessRulesTests.swift */,
-				72C2FAE082E2186DAFCDDCD3 /* WidgetSnapshotTests.swift */,
-			);
-			name = PittoTests;
-			sourceTree = "<group>";
-		};
-		0BBEBA3A88C1201CAE8EB9D6 = {
-			isa = PBXGroup;
-			children = (
-				8F872C1082B6413A2BFA8062 /* Products */,
-				E2307F5AA999CF91FF41B544 /* Frameworks */,
-				3C704F65033D9690538A1E21 /* PittoApp */,
-				B69A7C7C2BDB7C9D94BDFE65 /* SharedKit */,
-				7E1FD2118289477772E559F6 /* PittoWidgetExtension */,
-				D007ADDDC80F61C2F04A2898 /* PittoNotificationService */,
-				0AC7CB7B4E6D46C28269A8ED /* PittoTests */,
-				0BE3D8EAA9CDBDE860B1942F /* PittoUITests */,
-				67B82BE2943C2C48F5A1497F /* docs */,
-			);
-			sourceTree = "<group>";
-		};
-		0BE3D8EAA9CDBDE860B1942F /* PittoUITests */ = {
-			isa = PBXGroup;
-			children = (
-				64C96BE893F4F92C73AC927C /* PittoUITests.swift */,
-			);
-			name = PittoUITests;
-			sourceTree = "<group>";
-		};
-		3C704F65033D9690538A1E21 /* PittoApp */ = {
-			isa = PBXGroup;
-			children = (
-				0CC26D0AF9CA8520DF644DB4 /* AdsIntegration.swift */,
-				20D2D1098CB1750B0F162BFC /* AnniversarySettingsView.swift */,
-				A92E4E0902810B9379C2005F /* AppServices.swift */,
-				046EBE83AE6B87D760099298 /* AppState.swift */,
-				966AB8F5419E799F003714D9 /* CameraHomeView.swift */,
-				DD3CAA3C3C07D1EAC216B1CF /* DesignSystem.swift */,
-				311A6DECB2ED0E901BF40941 /* GroupManagementView.swift */,
-				6396C5A9CF55174BB76B0B52 /* HistoryView.swift */,
-				FF178C768ED244E66547E0D9 /* MainPagerView.swift */,
-				B1B66ED00FCAC3C52BC1CDCF /* MonthlyReportView.swift */,
-				F73929EDE3281F223C6C63A0 /* OnboardingView.swift */,
-				8668925B0F6FBA5B8ABB96C3 /* PairSetupView.swift */,
-				78770FA01864DD94DFF5C4E6 /* PaywallView.swift */,
-				0BF4F310F48CDBF5C814CBEE /* PhotoEditorView.swift */,
-				7FD2982C7E6BE768304C2B3A /* PittoApp.swift */,
-				53F1973CCA4610E187FC31D1 /* PittoModels.swift */,
-				E86D13BEB013AB167BFACFFC /* RootView.swift */,
-				8BBA98743B68DDBC51819D8A /* SettingsView.swift */,
-				A0244AF5B742DFB50AF00C9F /* ThemeGalleryView.swift */,
-				13A663DD76CA0E32A942CB21 /* TwoSecondVideoCaptureView.swift */,
-				28A4357AA7A1256F6971DB54 /* Assets.xcassets */,
-				D3B0852845DE70ED2971D12F /* PrivacyInfo.xcprivacy */,
-				155B87E05E5B6C824908D2EB /* InfoPlist.strings */,
-				0222202E1A59C08EDDD23174 /* Localizable.strings */,
-				9A83C9EB9D6EC0BE95566573 /* InfoPlist.strings */,
-				2D2B408A9D26B532BEAE6DE5 /* Localizable.strings */,
-				518B22A7B683D2862662B6ED /* InfoPlist.strings */,
-				56A34EB40C1223CC94FD0687 /* Localizable.strings */,
-				FAC97E5A90481F2CE6A93B39 /* InfoPlist.strings */,
-				008898B4C0F9750D52AB57FD /* Localizable.strings */,
-			);
-			name = PittoApp;
-			sourceTree = "<group>";
-		};
-		67B82BE2943C2C48F5A1497F /* docs */ = {
-			isa = PBXGroup;
-			children = (
-				68F672F1062D60F96167A2F4 /* README.md */,
-				C2D61F3DF5F0D3860FEC0227 /* ReleaseChecklist.md */,
-				B29F5208DE589940352D0453 /* SpecificationCoverage.md */,
-				9A252988F350131866AC4981 /* AppStoreSubmission.md */,
-			);
-			name = docs;
-			sourceTree = "<group>";
-		};
-		7E1FD2118289477772E559F6 /* PittoWidgetExtension */ = {
-			isa = PBXGroup;
-			children = (
-				B34D5E83B6D222FB69F49BE4 /* PittoWidget.swift */,
-				41C1698BC08DB6147E0DE2CD /* PittoWidgetBundle.swift */,
-			);
-			name = PittoWidgetExtension;
-			sourceTree = "<group>";
-		};
-		8F872C1082B6413A2BFA8062 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				60B4115D5C520E2B27B1964F /* Pitto.app */,
-				D81AC54534C0E89F5F3171BE /* PittoWidgetExtension.appex */,
-				98D3BFB1AB13A8375A889470 /* PittoNotificationService.appex */,
-				A750356351C7376B7608445A /* PittoTests.xctest */,
-				193B2CEEFE0479AC56E67548 /* PittoUITests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		ABC43D6595BA41144E82C175 /* iOS */ = {
-			isa = PBXGroup;
-			children = (
-				309E74CF7DFD06BAA675D8E6 /* Foundation.framework */,
-			);
-			name = iOS;
-			sourceTree = "<group>";
-		};
-		B69A7C7C2BDB7C9D94BDFE65 /* SharedKit */ = {
-			isa = PBXGroup;
-			children = (
-				6F950DD0F65EC52FEC0D3923 /* BusinessRules.swift */,
-				D24108FF47EAF2E2C1BB65E1 /* PittoConstants.swift */,
-				8F4DD18BEF34FD180A558221 /* WidgetSnapshot.swift */,
-			);
-			name = SharedKit;
-			sourceTree = "<group>";
-		};
-		D007ADDDC80F61C2F04A2898 /* PittoNotificationService */ = {
-			isa = PBXGroup;
-			children = (
-				D5A2CEF081D349F5063A6661 /* NotificationService.swift */,
+				D9E92C11B498A13CBC0F2AF4 /* NotificationService.swift */,
 			);
 			name = PittoNotificationService;
 			sourceTree = "<group>";
 		};
-		E2307F5AA999CF91FF41B544 /* Frameworks */ = {
+		2BE23E46595799FEC503D040 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				ABC43D6595BA41144E82C175 /* iOS */,
+				D4E474F0A1FCD6867EE40FC8 /* Pitto.app */,
+				41124AA2EFDF974836ED4AFB /* PittoWidgetExtension.appex */,
+				5221ABF7E3A822FA40BB3D7D /* PittoNotificationService.appex */,
+				B7AE2FC19848F107785310D2 /* PittoTests.xctest */,
+				3CD7B7DEE44F506ADE21F702 /* PittoUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		395698750B5D0F3C5596AE71 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				DF4D65E10F86DB0C9F51C277 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		5B6F5A97D3CB4B501AE862C8 /* PittoTests */ = {
+			isa = PBXGroup;
+			children = (
+				481385B9F7C1F1ED1E500ECA /* BusinessRulesTests.swift */,
+				4D816E8E1682935BC28A1D63 /* WidgetSnapshotTests.swift */,
+			);
+			name = PittoTests;
+			sourceTree = "<group>";
+		};
+		6029E7AD9B5847BB0FFC6818 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				395698750B5D0F3C5596AE71 /* iOS */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6855CD30D8C05556556AF477 /* SharedKit */ = {
+			isa = PBXGroup;
+			children = (
+				76423D8033CA90A85AB26242 /* BusinessRules.swift */,
+				311E26DACB90E4D71F79B3C8 /* PittoConstants.swift */,
+				B1F7BA0D4DA2C8F83DDF51FE /* WidgetSnapshot.swift */,
+			);
+			name = SharedKit;
+			sourceTree = "<group>";
+		};
+		7B0871B54738EBDD553AA7F8 /* docs */ = {
+			isa = PBXGroup;
+			children = (
+				E57ECE65E91D03F297B3535D /* README.md */,
+				FF21A664AF16B153863397CA /* ReleaseChecklist.md */,
+				44F56E5A4FC038C22C9A0F26 /* SpecificationCoverage.md */,
+				AC9073ECADF4B9667141271A /* AppStoreSubmission.md */,
+			);
+			name = docs;
+			sourceTree = "<group>";
+		};
+		A4E13281C9CEFFC4A0BB1AB1 /* PittoApp */ = {
+			isa = PBXGroup;
+			children = (
+				DEF1733FC5344BE0836C61A5 /* AdsIntegration.swift */,
+				B79DC59582C8788FE9C616D1 /* AnniversarySettingsView.swift */,
+				95D602E877D7A37B493939AA /* AppServices.swift */,
+				C97118AE4EAF404D59A05370 /* AppState.swift */,
+				28A8BFB854C02113B0EA1E7C /* CameraHomeView.swift */,
+				26A505DFCE6DBF1EF653C27D /* DesignSystem.swift */,
+				FD42FF277709B002F7A94923 /* GroupManagementView.swift */,
+				A35A42E5DF8074599C21DB82 /* HistoryView.swift */,
+				D0C7C512B1CF519A9C2AFD2A /* MainPagerView.swift */,
+				9813ADC4ABA28D7464CAB7E0 /* MonthlyReportView.swift */,
+				68DF2F642BD444E145F245DB /* OnboardingView.swift */,
+				3F38777165BFDDBE49BE7B18 /* PairSetupView.swift */,
+				EC30DE04ADD959124BE9EA0D /* PaywallView.swift */,
+				816C4EBEFD8F0491812C01E0 /* PhotoEditorView.swift */,
+				B4D3C9328669D181281201C7 /* PittoApp.swift */,
+				DA970BB49321D198C2FCA4BA /* PittoModels.swift */,
+				EA2F55177BF4952663C52CB6 /* RootView.swift */,
+				B8C79827CBDBDA166B96A546 /* SettingsView.swift */,
+				44735000E53FBA19440189CF /* ThemeGalleryView.swift */,
+				CBB3CBED14D3CEAA687D02EA /* TwoSecondVideoCaptureView.swift */,
+				29BE3964BA0131EC3BF55868 /* Assets.xcassets */,
+				DF4F6A21BC1EAC41950B9DC4 /* PrivacyInfo.xcprivacy */,
+				B39F94F0C0C74C5BBE93E5A5 /* InfoPlist.strings */,
+				7A9C08729734CDFC342354E3 /* Localizable.strings */,
+				2CB8940D1D258B94D89B0F9D /* InfoPlist.strings */,
+				02EA317A42D770545FE108C5 /* Localizable.strings */,
+				767C613234CADA8888468C5F /* InfoPlist.strings */,
+				2F88C1E7C47122414145778E /* Localizable.strings */,
+				646F0AA355645F41A0E7CF13 /* InfoPlist.strings */,
+				ED4F91C76A53E7B7B06F860A /* Localizable.strings */,
+			);
+			name = PittoApp;
+			sourceTree = "<group>";
+		};
+		A7B58A353959E122F808EA5C /* PittoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				DC2EF44A9F4D4702EE0E212F /* PittoUITests.swift */,
+			);
+			name = PittoUITests;
+			sourceTree = "<group>";
+		};
+		AD3325CFD165839E3D1BDBA8 /* PittoWidgetExtension */ = {
+			isa = PBXGroup;
+			children = (
+				C325E421D2321E62B58C7770 /* PittoWidget.swift */,
+				9D0470DB17C6FFB57F46A5AF /* PittoWidgetBundle.swift */,
+			);
+			name = PittoWidgetExtension;
+			sourceTree = "<group>";
+		};
+		F9147ADBA87A477D82321477 = {
+			isa = PBXGroup;
+			children = (
+				2BE23E46595799FEC503D040 /* Products */,
+				6029E7AD9B5847BB0FFC6818 /* Frameworks */,
+				A4E13281C9CEFFC4A0BB1AB1 /* PittoApp */,
+				6855CD30D8C05556556AF477 /* SharedKit */,
+				AD3325CFD165839E3D1BDBA8 /* PittoWidgetExtension */,
+				1955946B9C26E256EF21ABC5 /* PittoNotificationService */,
+				5B6F5A97D3CB4B501AE862C8 /* PittoTests */,
+				A7B58A353959E122F808EA5C /* PittoUITests */,
+				7B0871B54738EBDD553AA7F8 /* docs */,
+			);
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		0D938A2D0B284CBC4D33723F /* PittoTests */ = {
+		0A8A39DB9DD51A0EA89D43D9 /* PittoUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = CE38BAB0C956EADF9B47A370 /* Build configuration list for PBXNativeTarget "PittoTests" */;
+			buildConfigurationList = 4B536146B6897BC087A19F5D /* Build configuration list for PBXNativeTarget "PittoUITests" */;
 			buildPhases = (
-				D2A6AB53DF29A4FBE56DF7F6 /* Sources */,
-				940BC7DABC475502DF4130C1 /* Frameworks */,
-				66764BCE5A343CB988325D17 /* Resources */,
+				1DD70E8FFA77EF7A12D257A0 /* Sources */,
+				6D5BAC2AB104128DEEAB1DA5 /* Frameworks */,
+				06211080991284FF4DFFBD2A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				1DFB133FD4A6D559DF2EDF19 /* PBXTargetDependency */,
-			);
-			name = PittoTests;
-			productName = PittoTests;
-			productReference = A750356351C7376B7608445A /* PittoTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
-		};
-		35441E77ED6976A7919D040A /* PittoWidgetExtension */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 34509A7EF1AD2B2228055EDD /* Build configuration list for PBXNativeTarget "PittoWidgetExtension" */;
-			buildPhases = (
-				28785E3496FC03576ADF756C /* Sources */,
-				5C2FA4698E2707BACB2957D2 /* Frameworks */,
-				8DECC74B60FCD6466A7EA6CE /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-			);
-			name = PittoWidgetExtension;
-			productName = PittoWidgetExtension;
-			productReference = D81AC54534C0E89F5F3171BE /* PittoWidgetExtension.appex */;
-			productType = "com.apple.product-type.app-extension";
-		};
-		7A211D1D49CEC7D1F5958AA6 /* PittoUITests */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = 5903943CD0DC3B020C60B6F8 /* Build configuration list for PBXNativeTarget "PittoUITests" */;
-			buildPhases = (
-				94A957080469B4444700A740 /* Sources */,
-				11456308F53912B4818C0565 /* Frameworks */,
-				79F083DA7955D3AC1DB9A4C3 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				8FBB56154AD9606C8E31AB4D /* PBXTargetDependency */,
+				37B07F2399F4D418E5768BAA /* PBXTargetDependency */,
 			);
 			name = PittoUITests;
 			productName = PittoUITests;
-			productReference = 193B2CEEFE0479AC56E67548 /* PittoUITests.xctest */;
+			productReference = 3CD7B7DEE44F506ADE21F702 /* PittoUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
-		A33A31194DCFF3E2EE1E7875 /* Pitto */ = {
+		84F35BF0C72CA0CE7639CF01 /* PittoTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = CAFFA671B9C143ADFAE1657D /* Build configuration list for PBXNativeTarget "Pitto" */;
+			buildConfigurationList = 023E24CA6928752A6F62B822 /* Build configuration list for PBXNativeTarget "PittoTests" */;
 			buildPhases = (
-				AF0565CB342465AD5F9C48AE /* Sources */,
-				545C8738762DF6989A0E4252 /* Frameworks */,
-				836ECE3121E6D2F5CA9EF393 /* Resources */,
-				2D8E69392ECFD9D27FB244F7 /* Embed App Extensions */,
+				80E1A604251CA6760113A10C /* Sources */,
+				4BFFD2F51C46D735FB768453 /* Frameworks */,
+				D9AF0038D11806B91269D9DA /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				09C6B5A35A5395E442A44E2E /* PBXTargetDependency */,
-				51EA4D853AA2FB0DE1A85A2A /* PBXTargetDependency */,
+				D49E87A39B4C7B044C2A6966 /* PBXTargetDependency */,
 			);
-			name = Pitto;
-			productName = Pitto;
-			productReference = 60B4115D5C520E2B27B1964F /* Pitto.app */;
-			productType = "com.apple.product-type.application";
+			name = PittoTests;
+			productName = PittoTests;
+			productReference = B7AE2FC19848F107785310D2 /* PittoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		BE3768CBF6C4E0F725D3D5D5 /* PittoNotificationService */ = {
+		8B6F545632F83B1A3F906526 /* PittoNotificationService */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 23DFFED7E1A35B128E0F1B16 /* Build configuration list for PBXNativeTarget "PittoNotificationService" */;
+			buildConfigurationList = F69CA201B4D64AA148A3EADF /* Build configuration list for PBXNativeTarget "PittoNotificationService" */;
 			buildPhases = (
-				50BAB31EAC1483611FB77D4B /* Sources */,
-				0D54CC11FF75E5800396BFD6 /* Frameworks */,
-				78C573EBB550E365126BE501 /* Resources */,
+				B88237430C1E4925C3C9BB46 /* Sources */,
+				4185B9C146AA777E7952B5BA /* Frameworks */,
+				E94AC4C8BCF3BB3631EA3083 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -447,36 +410,73 @@
 			);
 			name = PittoNotificationService;
 			productName = PittoNotificationService;
-			productReference = 98D3BFB1AB13A8375A889470 /* PittoNotificationService.appex */;
+			productReference = 5221ABF7E3A822FA40BB3D7D /* PittoNotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		C1A7D5998FE38F8453B8E143 /* Pitto */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FAC93C45E858BF397B931DD5 /* Build configuration list for PBXNativeTarget "Pitto" */;
+			buildPhases = (
+				1057FA82D71C7B249E888920 /* Sources */,
+				DBDBDB1756F3F21A38AC7F70 /* Frameworks */,
+				9A9D38BC014AAD30FFA2B2B8 /* Resources */,
+				B8B8B4872805B14AAD22FEB3 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7C2A2B1DCD59B508F4A8B112 /* PBXTargetDependency */,
+				4E8D6239738585CD7EDA4793 /* PBXTargetDependency */,
+			);
+			name = Pitto;
+			productName = Pitto;
+			productReference = D4E474F0A1FCD6867EE40FC8 /* Pitto.app */;
+			productType = "com.apple.product-type.application";
+		};
+		CCE249F9091DDFD82ACC4C8E /* PittoWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C316C3FA66D3E47E1AE739B /* Build configuration list for PBXNativeTarget "PittoWidgetExtension" */;
+			buildPhases = (
+				4F1C1EE6294CE17D29D63F27 /* Sources */,
+				A465F7815392BFE24F4F218B /* Frameworks */,
+				922CBBE9E6EEC3DC52E7772E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PittoWidgetExtension;
+			productName = PittoWidgetExtension;
+			productReference = 41124AA2EFDF974836ED4AFB /* PittoWidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		F409DF96854CE5708EAB2AC8 /* Project object */ = {
+		27291300D08DFCF802BC5DD8 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 2650;
 				LastUpgradeCheck = 2650;
 				TargetAttributes = {
-					0D938A2D0B284CBC4D33723F = {
+					0A8A39DB9DD51A0EA89D43D9 = {
 						CreatedOnToolsVersion = 26.5;
 					};
-					35441E77ED6976A7919D040A = {
+					84F35BF0C72CA0CE7639CF01 = {
 						CreatedOnToolsVersion = 26.5;
 					};
-					7A211D1D49CEC7D1F5958AA6 = {
+					8B6F545632F83B1A3F906526 = {
 						CreatedOnToolsVersion = 26.5;
 					};
-					A33A31194DCFF3E2EE1E7875 = {
+					C1A7D5998FE38F8453B8E143 = {
 						CreatedOnToolsVersion = 26.5;
 					};
-					BE3768CBF6C4E0F725D3D5D5 = {
+					CCE249F9091DDFD82ACC4C8E = {
 						CreatedOnToolsVersion = 26.5;
 					};
 				};
 			};
-			buildConfigurationList = 767D78DB3293F3C3A816B84A /* Build configuration list for PBXProject "Pitto" */;
+			buildConfigurationList = 3EFF879799FD2129ECE72BCD /* Build configuration list for PBXProject "Pitto" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -484,62 +484,62 @@
 				en,
 				Base,
 			);
-			mainGroup = 0BBEBA3A88C1201CAE8EB9D6;
+			mainGroup = F9147ADBA87A477D82321477;
 			minimizedProjectReferenceProxies = 0;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 8F872C1082B6413A2BFA8062 /* Products */;
+			productRefGroup = 2BE23E46595799FEC503D040 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A33A31194DCFF3E2EE1E7875 /* Pitto */,
-				35441E77ED6976A7919D040A /* PittoWidgetExtension */,
-				BE3768CBF6C4E0F725D3D5D5 /* PittoNotificationService */,
-				0D938A2D0B284CBC4D33723F /* PittoTests */,
-				7A211D1D49CEC7D1F5958AA6 /* PittoUITests */,
+				C1A7D5998FE38F8453B8E143 /* Pitto */,
+				CCE249F9091DDFD82ACC4C8E /* PittoWidgetExtension */,
+				8B6F545632F83B1A3F906526 /* PittoNotificationService */,
+				84F35BF0C72CA0CE7639CF01 /* PittoTests */,
+				0A8A39DB9DD51A0EA89D43D9 /* PittoUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		66764BCE5A343CB988325D17 /* Resources */ = {
+		06211080991284FF4DFFBD2A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		78C573EBB550E365126BE501 /* Resources */ = {
+		922CBBE9E6EEC3DC52E7772E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		79F083DA7955D3AC1DB9A4C3 /* Resources */ = {
+		9A9D38BC014AAD30FFA2B2B8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6CDF451938E9664402B06177 /* Assets.xcassets in Resources */,
+				861F888BCE40D496A97A1816 /* PrivacyInfo.xcprivacy in Resources */,
+				258DABF0DFEB1A5865C7F85B /* InfoPlist.strings in Resources */,
+				D439A7DADBD1CA69058518A4 /* Localizable.strings in Resources */,
+				1EFDF47C68076AE7D616CE3F /* InfoPlist.strings in Resources */,
+				310CF297C0CF33CDAAF89484 /* Localizable.strings in Resources */,
+				5028A3092CA4E5F20BDE1DE1 /* InfoPlist.strings in Resources */,
+				368519FF62D3C295161C10A2 /* Localizable.strings in Resources */,
+				40B32DDA959361894B440236 /* InfoPlist.strings in Resources */,
+				425D7D971DA42C6A9C379336 /* Localizable.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9AF0038D11806B91269D9DA /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		836ECE3121E6D2F5CA9EF393 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				8DDA7E00266E2649E1449946 /* Assets.xcassets in Resources */,
-				3810EA3CB44D07DD685CA674 /* PrivacyInfo.xcprivacy in Resources */,
-				FAA91B4A2C903458824A17AF /* InfoPlist.strings in Resources */,
-				52580DD0AFAE93DC54B7B617 /* Localizable.strings in Resources */,
-				18CEAE594CBD227159343E98 /* InfoPlist.strings in Resources */,
-				FB408A2A7BD1B6BC5055B75A /* Localizable.strings in Resources */,
-				98D3474E3E49534CF9F51C76 /* InfoPlist.strings in Resources */,
-				23E0364F0A8E9F2286F39BBC /* Localizable.strings in Resources */,
-				1F5FB18949316C84B9108B60 /* InfoPlist.strings in Resources */,
-				7D534F86735F9D30D72DA534 /* Localizable.strings in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		8DECC74B60FCD6466A7EA6CE /* Resources */ = {
+		E94AC4C8BCF3BB3631EA3083 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -549,126 +549,407 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		28785E3496FC03576ADF756C /* Sources */ = {
+		1057FA82D71C7B249E888920 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5B5384A9695B5675AC417BC6 /* BusinessRules.swift in Sources */,
-				BB7D9A6F2986669A0A8A2CC7 /* PittoConstants.swift in Sources */,
-				B28F70645D187CBE5B95A38F /* WidgetSnapshot.swift in Sources */,
-				8F66C84BFFC875E53591C431 /* PittoWidget.swift in Sources */,
-				F856D0FDB93AB0820B1251E3 /* PittoWidgetBundle.swift in Sources */,
+				24E7987117249E22365EECFF /* BusinessRules.swift in Sources */,
+				63091B510F9B49A23255A4C8 /* PittoConstants.swift in Sources */,
+				37232CB66804B28D320141FF /* WidgetSnapshot.swift in Sources */,
+				EE791BA4B6BB6E7AA992268F /* AdsIntegration.swift in Sources */,
+				1E6EEFC3E73C215FB85B436B /* AnniversarySettingsView.swift in Sources */,
+				02D92B4C5DB50BDC88F41712 /* AppServices.swift in Sources */,
+				F186B1F4BA774A8B8508846E /* AppState.swift in Sources */,
+				DD9E73CC2A99864C71BD925D /* CameraHomeView.swift in Sources */,
+				32F76BBC65E1DEB453A2462D /* DesignSystem.swift in Sources */,
+				F3147107FB16B61B08E4859D /* GroupManagementView.swift in Sources */,
+				7255DB861570A178002915DB /* HistoryView.swift in Sources */,
+				8C10EF91281099C842704906 /* MainPagerView.swift in Sources */,
+				539EFFAA90D2C9D36638300C /* MonthlyReportView.swift in Sources */,
+				F68B5F2C94E99D1DEE77305C /* OnboardingView.swift in Sources */,
+				7CF77DEF89139FF6FBE5E73D /* PairSetupView.swift in Sources */,
+				E9B24B1BB499CAF1A2E619DB /* PaywallView.swift in Sources */,
+				0D95B9CF7B9AC5CA508A07E5 /* PhotoEditorView.swift in Sources */,
+				1546A853D875493E6DA4F9B6 /* PittoApp.swift in Sources */,
+				CFE312E7D387454766C3D039 /* PittoModels.swift in Sources */,
+				241CF2AD03B7804552F5AD59 /* RootView.swift in Sources */,
+				BB52495D0F1807F8FB14590C /* SettingsView.swift in Sources */,
+				A5C064BFE20A89C07DF633A2 /* ThemeGalleryView.swift in Sources */,
+				879282C148313A5174C23769 /* TwoSecondVideoCaptureView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		50BAB31EAC1483611FB77D4B /* Sources */ = {
+		1DD70E8FFA77EF7A12D257A0 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				7A1151A178A6E5D791E8E1FB /* NotificationService.swift in Sources */,
+				BDC00AB3BB287582271FD1D7 /* PittoUITests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		94A957080469B4444700A740 /* Sources */ = {
+		4F1C1EE6294CE17D29D63F27 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C706B87D6F3557AE576645C3 /* PittoUITests.swift in Sources */,
+				D7E49FFC0518DE8E0685C4C2 /* BusinessRules.swift in Sources */,
+				327CFF1F7B253B3D71D63131 /* PittoConstants.swift in Sources */,
+				9BA3A80BC901607023A04590 /* WidgetSnapshot.swift in Sources */,
+				D6A51B89319CFB74522EAC4C /* PittoWidget.swift in Sources */,
+				FCA2CC832FC0A867F62986B9 /* PittoWidgetBundle.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		AF0565CB342465AD5F9C48AE /* Sources */ = {
+		80E1A604251CA6760113A10C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2719766D5D4CEB6AF25B8CC9 /* BusinessRules.swift in Sources */,
-				918A03ACB7C11E4062EFEDD9 /* PittoConstants.swift in Sources */,
-				66E7472A5EE70E7DC1C2A626 /* WidgetSnapshot.swift in Sources */,
-				29E67086FC0B3A332A03D002 /* AdsIntegration.swift in Sources */,
-				C3AD26B0CB702CF78C4E7CA6 /* AnniversarySettingsView.swift in Sources */,
-				FAA233187C850024ED009C1F /* AppServices.swift in Sources */,
-				B7CD08295D7DA81EF6F5A794 /* AppState.swift in Sources */,
-				59CE0E15CEA6496F55A9DBE6 /* CameraHomeView.swift in Sources */,
-				08544855AE897CC4B3549991 /* DesignSystem.swift in Sources */,
-				405550F9573AF43D36461B0B /* GroupManagementView.swift in Sources */,
-				608C6C8330D8924BCFDD0435 /* HistoryView.swift in Sources */,
-				1BFADF4BCB2460E7DE7F1611 /* MainPagerView.swift in Sources */,
-				27413AE91788DA3FC7198BA3 /* MonthlyReportView.swift in Sources */,
-				EFA8B216921624C582A163ED /* OnboardingView.swift in Sources */,
-				267ABC1F0B5580F2CADABB3E /* PairSetupView.swift in Sources */,
-				51812397876F5605193B5B81 /* PaywallView.swift in Sources */,
-				A21ECF658D71142B88513C97 /* PhotoEditorView.swift in Sources */,
-				C4ABBC8FF5ABB52A73865268 /* PittoApp.swift in Sources */,
-				5294BAA61EF79E9183FB2D74 /* PittoModels.swift in Sources */,
-				1BB8B06C22114A6B0297A872 /* RootView.swift in Sources */,
-				A2AEAD0AA974AA54DF0A5492 /* SettingsView.swift in Sources */,
-				EF2E708ED5A7B76DB7A1596D /* ThemeGalleryView.swift in Sources */,
-				250F3B87BCA902AC65549CFC /* TwoSecondVideoCaptureView.swift in Sources */,
+				62751697743E2B3F44045F1E /* BusinessRules.swift in Sources */,
+				A674B96E45353C8096FC7BB8 /* PittoConstants.swift in Sources */,
+				103ACA7EF2D835078FE4700D /* WidgetSnapshot.swift in Sources */,
+				3FB5896506E1B029108B4C38 /* AdsIntegration.swift in Sources */,
+				55526C5BC7D0D723B5CC3635 /* AnniversarySettingsView.swift in Sources */,
+				BC64CD9720E23F26BD02E2A5 /* AppServices.swift in Sources */,
+				D1E882F90C0A65E8535AD239 /* AppState.swift in Sources */,
+				9E4DF5AFC858E49B71CCFF7B /* CameraHomeView.swift in Sources */,
+				FE014ED52359A9B94E3D6B9F /* DesignSystem.swift in Sources */,
+				784AD7B444B4224DFC26B445 /* GroupManagementView.swift in Sources */,
+				80DCE2740FD5C9F82970B7CF /* HistoryView.swift in Sources */,
+				F94EDE5C68F9F139F61415C3 /* MainPagerView.swift in Sources */,
+				9CC37766D8264FF86080586F /* MonthlyReportView.swift in Sources */,
+				9C18DEB7C26BAB2E99772180 /* OnboardingView.swift in Sources */,
+				F2E741A3F07A094AD4488042 /* PairSetupView.swift in Sources */,
+				C6570E3196B1B303289397D1 /* PaywallView.swift in Sources */,
+				650FB367CC13BAA205E8CDFC /* PhotoEditorView.swift in Sources */,
+				09E974D4FAE701EA53A5FECD /* PittoModels.swift in Sources */,
+				7DE658D886C2257361B3D2BB /* RootView.swift in Sources */,
+				6A5ADA5D30142C93D039DB9F /* SettingsView.swift in Sources */,
+				BFDD1F07B77F267045B65580 /* ThemeGalleryView.swift in Sources */,
+				97C7EE1AF47E71438441761E /* TwoSecondVideoCaptureView.swift in Sources */,
+				6BAD164B7A0FCCEDEAC6934A /* BusinessRulesTests.swift in Sources */,
+				09FD7616A5AB0774FEB5EFC8 /* WidgetSnapshotTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		D2A6AB53DF29A4FBE56DF7F6 /* Sources */ = {
+		B88237430C1E4925C3C9BB46 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5651D2CE0098D800974F5389 /* BusinessRules.swift in Sources */,
-				B6597D76004BF4D7F9A94AB4 /* PittoConstants.swift in Sources */,
-				14D92C14F973DB8954A87E2F /* WidgetSnapshot.swift in Sources */,
-				DB22413353AB06774D832008 /* AdsIntegration.swift in Sources */,
-				2A91F9050C0F3B86F630D7D6 /* AnniversarySettingsView.swift in Sources */,
-				C350B639145D713837696E26 /* AppServices.swift in Sources */,
-				B8D86F29CFD5F3AB82BD5EFB /* AppState.swift in Sources */,
-				3CAC3D1341075B61AFB8C142 /* CameraHomeView.swift in Sources */,
-				1052CC386A1CFD9A1FC66D49 /* DesignSystem.swift in Sources */,
-				922CAB1D62505E5C74D7729E /* GroupManagementView.swift in Sources */,
-				E8118253DFE799AE21CAE716 /* HistoryView.swift in Sources */,
-				EA161E6CCE0043B8620935B8 /* MainPagerView.swift in Sources */,
-				DE5A7C02BAA176E9E3D53DA4 /* MonthlyReportView.swift in Sources */,
-				31241AD3288A048E387F14D1 /* OnboardingView.swift in Sources */,
-				71CC919E969970B119EB49F9 /* PairSetupView.swift in Sources */,
-				6CD83C0875F291EAC9BF457F /* PaywallView.swift in Sources */,
-				56AC505E80220BB743FC4635 /* PhotoEditorView.swift in Sources */,
-				DA6B039E1D3B3D181B4CA52D /* PittoModels.swift in Sources */,
-				033900BB73EEDD67FFBFF219 /* RootView.swift in Sources */,
-				63014BBEBB6754594BF8351B /* SettingsView.swift in Sources */,
-				A6048BFD23792A7E4F9CAAC5 /* ThemeGalleryView.swift in Sources */,
-				2B75F0806FEC9A303224E76C /* TwoSecondVideoCaptureView.swift in Sources */,
-				EC11711A25703EA015E8F385 /* BusinessRulesTests.swift in Sources */,
-				38D968C27FD58303A8DC681D /* WidgetSnapshotTests.swift in Sources */,
+				2EF2B72261CDFEED35DA699E /* NotificationService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		09C6B5A35A5395E442A44E2E /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = PittoWidgetExtension;
-			target = 35441E77ED6976A7919D040A /* PittoWidgetExtension */;
-			targetProxy = E8F2948661F87EF1B93114C8 /* PBXContainerItemProxy */;
-		};
-		1DFB133FD4A6D559DF2EDF19 /* PBXTargetDependency */ = {
+		37B07F2399F4D418E5768BAA /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = Pitto;
-			target = A33A31194DCFF3E2EE1E7875 /* Pitto */;
-			targetProxy = AC319AD20124165490DE582A /* PBXContainerItemProxy */;
+			target = C1A7D5998FE38F8453B8E143 /* Pitto */;
+			targetProxy = 1237C17DC03A1AC1B1B75A1F /* PBXContainerItemProxy */;
 		};
-		51EA4D853AA2FB0DE1A85A2A /* PBXTargetDependency */ = {
+		4E8D6239738585CD7EDA4793 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = PittoNotificationService;
-			target = BE3768CBF6C4E0F725D3D5D5 /* PittoNotificationService */;
-			targetProxy = 8E3794421E1920E22BE7A6CC /* PBXContainerItemProxy */;
+			target = 8B6F545632F83B1A3F906526 /* PittoNotificationService */;
+			targetProxy = 5DB3C7B22549CF903CFEB1FC /* PBXContainerItemProxy */;
 		};
-		8FBB56154AD9606C8E31AB4D /* PBXTargetDependency */ = {
+		7C2A2B1DCD59B508F4A8B112 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = PittoWidgetExtension;
+			target = CCE249F9091DDFD82ACC4C8E /* PittoWidgetExtension */;
+			targetProxy = 6AF02D3DCC25F2D2DCA4DD06 /* PBXContainerItemProxy */;
+		};
+		D49E87A39B4C7B044C2A6966 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = Pitto;
-			target = A33A31194DCFF3E2EE1E7875 /* Pitto */;
-			targetProxy = 510FC11C0C6F96F9A239CED1 /* PBXContainerItemProxy */;
+			target = C1A7D5998FE38F8453B8E143 /* Pitto */;
+			targetProxy = 8A124BCF5EC040F8A06C4DAE /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		313E8D38543DF970728BF49D /* Debug */ = {
+		11C8EEE11A0DAA5709AD69E1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = PittoWidgetExtension/PittoWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PittoWidgetExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.widget;
+				PRODUCT_NAME = PittoWidgetExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		26ACE61C7ED7D36A8C905D53 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.tests;
+				PRODUCT_NAME = PittoTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pitto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pitto";
+			};
+			name = Debug;
+		};
+		40CDA6A8902D22010B3102D5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = PittoNotificationService/PittoNotificationService.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PittoNotificationService/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.doyoubelieveinfate.pitto.notification-service";
+				PRODUCT_NAME = PittoNotificationService;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		4D94AB3F986F9DE16A4C5B61 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = PittoApp/Pitto.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PittoApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto;
+				PRODUCT_NAME = Pitto;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		4F4F68C8D046448A4BE7DE85 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.tests;
+				PRODUCT_NAME = PittoTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pitto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pitto";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6D20DBB1B5E2FB75DC177E61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = PittoApp/Pitto.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PittoApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto;
+				PRODUCT_NAME = Pitto;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		813C2874B2DFE7494E8A0C86 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = PittoNotificationService/PittoNotificationService.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PittoNotificationService/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.doyoubelieveinfate.pitto.notification-service";
+				PRODUCT_NAME = PittoNotificationService;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8CA24F9F9B6987B41049C1F4 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = PittoWidgetExtension/PittoWidgetExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PittoWidgetExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.widget;
+				PRODUCT_NAME = PittoWidgetExtension;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A1696DF60EADD9C50592FF36 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		AAAE51EF7939BAF21337BA7A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.uitests;
+				PRODUCT_NAME = PittoUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TEST_TARGET_NAME = Pitto;
+			};
+			name = Debug;
+		};
+		D6B020187A88DB51132114F6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = YCWQR39M6L;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.uitests;
+				PRODUCT_NAME = PittoUITests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TEST_TARGET_NAME = Pitto;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DD33C520B53BE908076B331E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -729,345 +1010,64 @@
 			};
 			name = Debug;
 		};
-		3A4B548361675E904A5DB082 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.uitests;
-				PRODUCT_NAME = PittoUITests;
-				SDKROOT = iphoneos;
-				SWIFT_VERSION = 6.0;
-				TEST_TARGET_NAME = Pitto;
-			};
-			name = Debug;
-		};
-		5082DD787DFE03C6BAE8DD87 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				APPLICATION_EXTENSION_API_ONLY = YES;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_ENTITLEMENTS = PittoNotificationService/PittoNotificationService.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PittoNotificationService/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.doyoubelieveinfate.pitto.notification-service";
-				PRODUCT_NAME = PittoNotificationService;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 6.0;
-			};
-			name = Debug;
-		};
-		639041749C9AC3C438AD7C71 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				APPLICATION_EXTENSION_API_ONLY = YES;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_ENTITLEMENTS = PittoNotificationService/PittoNotificationService.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PittoNotificationService/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = "com.doyoubelieveinfate.pitto.notification-service";
-				PRODUCT_NAME = PittoNotificationService;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 6.0;
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		66E8F9EE161209CE5DBB7521 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				APPLICATION_EXTENSION_API_ONLY = YES;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_ENTITLEMENTS = PittoWidgetExtension/PittoWidgetExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PittoWidgetExtension/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.widget;
-				PRODUCT_NAME = PittoWidgetExtension;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 6.0;
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		912F0CAB88E41521E02140F6 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.uitests;
-				PRODUCT_NAME = PittoUITests;
-				SDKROOT = iphoneos;
-				SWIFT_VERSION = 6.0;
-				TEST_TARGET_NAME = Pitto;
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		975770A21B9AE5AB4FF380C3 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				SWIFT_VERSION = 5.0;
-			};
-			name = Release;
-		};
-		BE9126E585E9A2FBD88BA4F0 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.tests;
-				PRODUCT_NAME = PittoTests;
-				SDKROOT = iphoneos;
-				SWIFT_VERSION = 6.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pitto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pitto";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		CB8BD70302B64C49586754C1 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_ENTITLEMENTS = PittoApp/Pitto.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PittoApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto;
-				PRODUCT_NAME = Pitto;
-				SDKROOT = iphoneos;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SWIFT_VERSION = 6.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		CCD1DA0775E0F4686EFA8E2F /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_ENTITLEMENTS = PittoApp/Pitto.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PittoApp/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto;
-				PRODUCT_NAME = Pitto;
-				SDKROOT = iphoneos;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
-				SUPPORTS_MACCATALYST = NO;
-				SWIFT_VERSION = 6.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-			};
-			name = Release;
-		};
-		D232874A1258F0D2707E7811 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				APPLICATION_EXTENSION_API_ONLY = YES;
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_ENTITLEMENTS = PittoWidgetExtension/PittoWidgetExtension.entitlements;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = PittoWidgetExtension/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.widget;
-				PRODUCT_NAME = PittoWidgetExtension;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 6.0;
-			};
-			name = Debug;
-		};
-		DA083D1CBE5C0D73362C514D /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
-				BUNDLE_LOADER = "$(TEST_HOST)";
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = "";
-				ENABLE_USER_SCRIPT_SANDBOXING = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.doyoubelieveinfate.pitto.tests;
-				PRODUCT_NAME = PittoTests;
-				SDKROOT = iphoneos;
-				SWIFT_VERSION = 6.0;
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Pitto.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Pitto";
-			};
-			name = Debug;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		23DFFED7E1A35B128E0F1B16 /* Build configuration list for PBXNativeTarget "PittoNotificationService" */ = {
+		023E24CA6928752A6F62B822 /* Build configuration list for PBXNativeTarget "PittoTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				639041749C9AC3C438AD7C71 /* Release */,
-				5082DD787DFE03C6BAE8DD87 /* Debug */,
+				4F4F68C8D046448A4BE7DE85 /* Release */,
+				26ACE61C7ED7D36A8C905D53 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		34509A7EF1AD2B2228055EDD /* Build configuration list for PBXNativeTarget "PittoWidgetExtension" */ = {
+		1C316C3FA66D3E47E1AE739B /* Build configuration list for PBXNativeTarget "PittoWidgetExtension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				66E8F9EE161209CE5DBB7521 /* Release */,
-				D232874A1258F0D2707E7811 /* Debug */,
+				8CA24F9F9B6987B41049C1F4 /* Release */,
+				11C8EEE11A0DAA5709AD69E1 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5903943CD0DC3B020C60B6F8 /* Build configuration list for PBXNativeTarget "PittoUITests" */ = {
+		3EFF879799FD2129ECE72BCD /* Build configuration list for PBXProject "Pitto" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				912F0CAB88E41521E02140F6 /* Release */,
-				3A4B548361675E904A5DB082 /* Debug */,
+				DD33C520B53BE908076B331E /* Debug */,
+				A1696DF60EADD9C50592FF36 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		767D78DB3293F3C3A816B84A /* Build configuration list for PBXProject "Pitto" */ = {
+		4B536146B6897BC087A19F5D /* Build configuration list for PBXNativeTarget "PittoUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				313E8D38543DF970728BF49D /* Debug */,
-				975770A21B9AE5AB4FF380C3 /* Release */,
+				D6B020187A88DB51132114F6 /* Release */,
+				AAAE51EF7939BAF21337BA7A /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		CAFFA671B9C143ADFAE1657D /* Build configuration list for PBXNativeTarget "Pitto" */ = {
+		F69CA201B4D64AA148A3EADF /* Build configuration list for PBXNativeTarget "PittoNotificationService" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				CCD1DA0775E0F4686EFA8E2F /* Release */,
-				CB8BD70302B64C49586754C1 /* Debug */,
+				813C2874B2DFE7494E8A0C86 /* Release */,
+				40CDA6A8902D22010B3102D5 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		CE38BAB0C956EADF9B47A370 /* Build configuration list for PBXNativeTarget "PittoTests" */ = {
+		FAC93C45E858BF397B931DD5 /* Build configuration list for PBXNativeTarget "Pitto" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				BE9126E585E9A2FBD88BA4F0 /* Release */,
-				DA083D1CBE5C0D73362C514D /* Debug */,
+				6D20DBB1B5E2FB75DC177E61 /* Release */,
+				4D94AB3F986F9DE16A4C5B61 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = F409DF96854CE5708EAB2AC8 /* Project object */;
+	rootObject = 27291300D08DFCF802BC5DD8 /* Project object */;
 }

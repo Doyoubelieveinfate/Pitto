@@ -4,6 +4,14 @@
 
 Name: `Pitto`
 
+Apple ID: `6786603001`
+
+Bundle ID: `com.doyoubelieveinfate.pitto`
+
+SKU: `pitto-ios-1`
+
+Uploaded build: `1 (1.0)`
+
 Subtitle: `ふたりの写真がホーム画面に届く`
 
 Promotional text:
@@ -59,3 +67,9 @@ Offer code redemption is available from the Plus screen.
 ## Reviewer Test Account
 
 No custom account is required. iCloud sign-in is required for pair sharing.
+
+## Current App Store Connect Blockers
+
+- App Review contact phone number is required and must be entered manually in international format.
+- 6.5-inch App Store screenshots are still required.
+- App privacy, age rating, subscriptions, and production AdMob IDs must be completed in the account UI before pressing the final review submission button.

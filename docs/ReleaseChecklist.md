@@ -2,14 +2,15 @@
 
 ## Apple Developer
 
-- [ ] Set the final Team ID in `Pitto.xcodeproj` or Xcode signing settings.
-- [ ] Register bundle IDs:
+- [x] Set Team ID `YCWQR39M6L` in generated Xcode project settings.
+- [x] Register bundle IDs:
   - `com.doyoubelieveinfate.pitto`
   - `com.doyoubelieveinfate.pitto.widget`
   - `com.doyoubelieveinfate.pitto.notification-service`
-- [ ] Register App Group: `group.com.doyoubelieveinfate.pitto`.
-- [ ] Register iCloud container: `iCloud.com.doyoubelieveinfate.pitto`.
-- [ ] Enable CloudKit, iCloud Documents if required by review, Push Notifications, App Groups.
+- [x] Register App Group: `group.com.doyoubelieveinfate.pitto`.
+- [x] Register iCloud container: `iCloud.com.doyoubelieveinfate.pitto`.
+- [x] Enable CloudKit, Push Notifications, App Groups, Associated Domains, NFC, and In-App Purchase on the main App ID.
+- [x] Assign `group.com.doyoubelieveinfate.pitto` to app, widget, and notification-service App IDs.
 - [ ] Switch `aps-environment` to production for release signing.
 
 ## CloudKit
@@ -22,6 +23,10 @@
 
 ## App Store Connect
 
+- [x] Create app record `Pitto` (`6786603001`) with Bundle ID `com.doyoubelieveinfate.pitto` and SKU `pitto-ios-1`.
+- [x] Upload build `1 (1.0)` to App Store Connect.
+- [x] Select build `1 (1.0)` on the iOS 1.0 version page.
+- [ ] Enter App Review contact phone number in international format.
 - [ ] Create subscription group `Pitto Plus`.
 - [ ] Create products:
   - `pitto.plus.monthly`
@@ -73,4 +78,4 @@
 - [ ] 5.5-inch screenshots if required by current App Store Connect.
 - [ ] Optional preview video showing send-to-widget flow.
 - [ ] Review notes explain iCloud two-device flow and provide Sandbox subscription test steps.
-- [ ] GitHub Pages legal URLs are live.
+- [x] GitHub Pages legal URLs are configured.
