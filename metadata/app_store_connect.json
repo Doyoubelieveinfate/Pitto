@@ -5,9 +5,13 @@
   "bundleId": "com.doyoubelieveinfate.pitto",
   "appleId": "6786603001",
   "sku": "pitto-ios-1",
+  "uploadedBuild": "4 (1.0)",
+  "selectedBuild": "4 (1.0)",
+  "reviewDraftStatus": "READY_TO_SUBMIT",
   "category": "PHOTO_AND_VIDEO",
-  "contentRightsDeclaration": "DOES_NOT_USE_THIRD_PARTY_CONTENT",
+  "contentRightsDeclaration": "USES_THIRD_PARTY_OR_USER_PROVIDED_CONTENT",
   "supportEmail": "support@yukimorikawa.com",
+  "reviewContactPhone": "+819039942930",
   "supportUrl": "https://doyoubelieveinfate.github.io/Pitto/support.html",
   "privacyPolicyUrl": "https://doyoubelieveinfate.github.io/Pitto/privacy.html",
   "marketingUrl": "https://doyoubelieveinfate.github.io/Pitto/",
@@ -16,19 +20,43 @@
   "description": "Pittoは、恋人や親友と写真を送り合えるiPhone向け写真ウィジェットアプリです。カメラで撮って、ひとことや落書きを添えて送るだけ。相手のホーム画面ウィジェットに最新の写真が届き、ハートリアクションもウィジェットから返せます。記念日カウント、機嫌ステータス、履歴、着せ替え、2秒動画、ふたりレポ、Plus機能にも対応しています。",
   "keywords": "ウィジェット,写真,カップル,親友,ホーム画面,記念日,共有,CloudKit,着せ替え",
   "promotionalText": "撮った写真を、たいせつな人のホーム画面へ。Pittoはカップルや親友のための写真ウィジェットです。",
+  "privacy": {
+    "tracking": false,
+    "trackingUsageDescriptionIncluded": false,
+    "privacyManifestCollectedDataTypes": [],
+    "appStorePrivacyPolicyUrlSaved": true,
+    "appStorePrivacyAnswersPublished": true,
+    "appStoreCollectedDataDeclaration": "DATA_NOT_COLLECTED"
+  },
+  "appStoreConnect": {
+    "appPrice": "FREE",
+    "availability": "175 territories",
+    "ageRating": "12+",
+    "reviewDraftIncludesBuild": "4 (1.0)",
+    "finalManualActionRemaining": "Press 審査へ提出",
+    "manualReleaseAfterApproval": true
+  },
+  "subscriptionGroup": {
+    "name": "Pitto Plus",
+    "appleId": "22203603"
+  },
   "subscriptions": [
     {
+      "appleId": "6786648830",
       "productId": "pitto.plus.monthly",
       "referenceName": "Pitto Plus Monthly",
       "priceJpy": 480,
-      "trial": "7 days"
+      "status": "READY_TO_SUBMIT",
+      "introductoryOffer": null
     },
     {
+      "appleId": "6786656176",
       "productId": "pitto.plus.yearly",
       "referenceName": "Pitto Plus Yearly",
       "priceJpy": 3600,
-      "trial": "7 days"
+      "status": "READY_TO_SUBMIT",
+      "introductoryOffer": null
     }
   ],
-  "reviewNotes": "Full pair sharing requires two iCloud-signed-in iPhones. Create a CKShare invite on device A, accept it on device B, send a photo from A, then add the Pitto widget on B. StoreKit products: pitto.plus.monthly and pitto.plus.yearly. Support contact: support@yukimorikawa.com."
+  "reviewNotes": "Full pair sharing requires two iCloud-signed-in iPhones. Create a CKShare invite on device A, accept it on device B, send a photo from A, then add the Pitto widget on B. StoreKit products: pitto.plus.monthly and pitto.plus.yearly. Support contact: support@yukimorikawa.com. Phone: +819039942930."
 }

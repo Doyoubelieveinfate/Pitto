@@ -17,7 +17,12 @@ struct PittoApp: App {
             PairRecord.self,
             GroupMember.self
         ])
-        let configuration = ModelConfiguration("PittoModel", schema: schema)
+        let configuration = ModelConfiguration(
+            "PittoModel",
+            schema: schema,
+            groupContainer: .none,
+            cloudKitDatabase: .none
+        )
         do {
             modelContainer = try ModelContainer(for: schema, configurations: [configuration])
         } catch {

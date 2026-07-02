@@ -2,5 +2,3 @@
 "NSCameraUsageDescription" = "ペアに送る写真を撮影するためにカメラを使います。";
 "NSPhotoLibraryAddUsageDescription" = "受け取った写真を端末に保存するために写真ライブラリへ追加します。";
 "NSPhotoLibraryUsageDescription" = "Simulatorや端末にカメラがない場合に写真を選んで送信テストするために使います。";
-"NSUserTrackingUsageDescription" = "無料プランの広告を適切に表示するために使用します。許可しなくても非パーソナライズ広告を表示できます。";
-

@@ -18,6 +18,19 @@ final class AppState {
     var isSending = false
     var lastNudgeSentAt: Date?
     var lastWidgetReactionAt: Date?
+
+    init() {
+        let arguments = ProcessInfo.processInfo.arguments
+        if arguments.contains("-ScreenshotHistory") {
+            selectedPane = 0
+        } else if arguments.contains("-ScreenshotSettings") {
+            selectedPane = 2
+        }
+        showingPaywall = arguments.contains("-ScreenshotPaywall")
+        showingPairSetup = arguments.contains("-ScreenshotPairSetup")
+        showingThemeGallery = arguments.contains("-ScreenshotThemeGallery")
+        showingMonthlyReport = arguments.contains("-ScreenshotMonthlyReport")
+    }
 }
 
 struct EditablePhoto: Identifiable {

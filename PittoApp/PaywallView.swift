@@ -3,6 +3,7 @@ import SwiftUI
 
 struct PaywallView: View {
     @Environment(\.dismiss) private var dismiss
+    private let isScreenshotMode = ProcessInfo.processInfo.arguments.contains("-ScreenshotPaywall")
 
     var body: some View {
         NavigationStack {
@@ -10,16 +11,20 @@ struct PaywallView: View {
                 VStack(alignment: .leading, spacing: 18) {
                     SectionHeader(
                         title: "Pitto Plus",
-                        subtitle: "7日無料トライアル。ふたりの履歴、着せ替え、高画質、既読、カスタムリアクションを解放します。"
+                        subtitle: "ふたりの履歴、着せ替え、高画質、既読、カスタムリアクションを解放します。"
                     )
 
                     comparisonTable
 
-                    SubscriptionStoreView(productIDs: PittoPlan.plusProductIDs)
-                        .subscriptionStoreButtonLabel(.multiline)
-                        .subscriptionStorePickerItemBackground(.thinMaterial)
-                        .frame(minHeight: 320)
-                        .accessibilityIdentifier("paywall.subscriptionStore")
+                    if isScreenshotMode {
+                        fallbackPricingCards
+                    } else {
+                        SubscriptionStoreView(productIDs: PittoPlan.plusProductIDs)
+                            .subscriptionStoreButtonLabel(.multiline)
+                            .subscriptionStorePickerItemBackground(.thinMaterial)
+                            .frame(minHeight: 320)
+                            .accessibilityIdentifier("paywall.subscriptionStore")
+                    }
 
                     PittoCard {
                         VStack(alignment: .leading, spacing: 8) {
@@ -55,6 +60,32 @@ struct PaywallView: View {
         }
     }
 
+    private var fallbackPricingCards: some View {
+        VStack(spacing: 12) {
+            planCard(plan: .plusMonthly, caption: "毎月更新。いつでも解約できます")
+            planCard(plan: .plusYearly, caption: "月額よりお得な年額プラン")
+        }
+        .accessibilityIdentifier("paywall.fallbackPricing")
+    }
+
+    private func planCard(plan: PittoPlan, caption: String) -> some View {
+        PittoCard {
+            HStack(spacing: 14) {
+                VStack(alignment: .leading, spacing: 4) {
+                    Text(plan.shortTitle)
+                        .font(.headline)
+                    Text(caption)
+                        .font(.caption)
+                        .foregroundStyle(.secondary)
+                }
+                Spacer()
+                Text(plan.fallbackPriceText)
+                    .font(.title3.weight(.bold))
+                    .foregroundStyle(PittoTheme.peach)
+            }
+        }
+    }
+
     private var comparisonTable: some View {
         PittoCard {
             VStack(spacing: 12) {
@@ -84,4 +115,3 @@ struct PaywallView: View {
         }
     }
 }
-

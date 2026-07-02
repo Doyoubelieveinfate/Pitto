@@ -11,7 +11,7 @@
 - [x] Register iCloud container: `iCloud.com.doyoubelieveinfate.pitto`.
 - [x] Enable CloudKit, Push Notifications, App Groups, Associated Domains, NFC, and In-App Purchase on the main App ID.
 - [x] Assign `group.com.doyoubelieveinfate.pitto` to app, widget, and notification-service App IDs.
-- [ ] Switch `aps-environment` to production for release signing.
+- [x] Confirm App Store export signs with production push entitlement.
 
 ## CloudKit
 
@@ -24,31 +24,36 @@
 ## App Store Connect
 
 - [x] Create app record `Pitto` (`6786603001`) with Bundle ID `com.doyoubelieveinfate.pitto` and SKU `pitto-ios-1`.
-- [x] Upload build `1 (1.0)` to App Store Connect.
-- [x] Select build `1 (1.0)` on the iOS 1.0 version page.
-- [ ] Enter App Review contact phone number in international format.
-- [ ] Create subscription group `Pitto Plus`.
-- [ ] Create products:
+- [x] Upload build `4 (1.0)` to App Store Connect.
+- [x] Select build `4 (1.0)` on the iOS 1.0 version page.
+- [x] Save App Review contact phone number in international format: `+819039942930`.
+- [x] Create subscription group `Pitto Plus`.
+- [x] Create products:
   - `pitto.plus.monthly`
   - `pitto.plus.yearly`
-- [ ] Configure monthly price: JPY 480.
-- [ ] Configure yearly price: JPY 3,600.
-- [ ] Configure 7-day introductory trial.
-- [ ] Configure offer codes for creator seeding.
-- [ ] Add app privacy answers matching the in-app privacy policy.
-- [ ] Add age rating: 12+ target.
-- [ ] Add support contact: `support@yukimorikawa.com`.
-- [ ] Add support, privacy, and terms URLs:
+- [x] Configure monthly price: JPY 480.
+- [x] Configure yearly price: JPY 3,600.
+- [x] Remove launch introductory-offer claims until offers are configured in App Store Connect.
+- [ ] Optional: configure offer codes for creator seeding after subscription review/approval.
+- [x] Add app privacy answers matching the in-app privacy policy.
+- [x] Add age rating: 12+ target.
+- [x] Set app price to free and availability to all App Store territories.
+- [x] Save content rights declaration for user-provided/third-party content.
+- [x] Add iOS 1.0 with build `4 (1.0)` to the App Review draft.
+- [ ] Press the final `審査へ提出` button when the account owner is ready.
+- [x] Add support contact: `support@yukimorikawa.com`.
+- [x] Add support, privacy, and terms URLs:
   - `https://doyoubelieveinfate.github.io/Pitto/support.html`
   - `https://doyoubelieveinfate.github.io/Pitto/privacy.html`
   - `https://doyoubelieveinfate.github.io/Pitto/terms.html`
 
 ## Ads
 
+- [x] Keep production launch build free of ATT prompts until ad serving is configured.
 - [ ] Replace test AdMob IDs with production AdMob app/ad unit IDs after the AdMob app exists.
-- [ ] Link Google Mobile Ads SDK package if the production app will serve AdMob ads at launch.
-- [ ] Confirm Plus users skip ad initialization.
-- [ ] Confirm ATT denied path still shows non-personalized ads.
+- [ ] Link Google Mobile Ads SDK package only if the production app will serve AdMob ads at launch.
+- [ ] Confirm Plus users skip ad initialization if ads are enabled.
+- [ ] If a future build uses tracking, add ATT and update App Store privacy answers before upload.
 - [ ] Keep camera screen ad-free.
 
 ## Device Scenario Tests
@@ -62,7 +67,7 @@
 - [ ] B taps widget heart and A receives reaction.
 - [ ] Airplane mode send queues locally and retries after network returns.
 - [ ] Free user 31-day/100-photo history locks and paywall unlocks after Sandbox purchase.
-- [ ] Trial start, renewal, cancellation, restore all work in Sandbox.
+- [ ] Subscription purchase, renewal, cancellation, and restore all work in Sandbox.
 - [ ] Report, block, unlink, and account deletion work and are reflected in CloudKit.
 - [ ] VoiceOver can complete capture to send.
 - [ ] Reduce Motion simplifies send animation.
@@ -72,10 +77,11 @@
 
 ## Store Assets
 
-- [ ] 1024px App Icon included.
-- [ ] 6.7-inch screenshots.
-- [ ] 6.5-inch screenshots if required by current App Store Connect.
+- [x] 1024px App Icon included.
+- [x] Marketing-led icon source saved in `app-store-assets/icon-marketing/`.
+- [x] 6.9-inch screenshots in `app-store-assets/screenshots/iphone-69/`.
+- [x] 6.5-inch screenshots in `app-store-assets/screenshots/iphone-65/`.
 - [ ] 5.5-inch screenshots if required by current App Store Connect.
 - [ ] Optional preview video showing send-to-widget flow.
-- [ ] Review notes explain iCloud two-device flow and provide Sandbox subscription test steps.
+- [x] Review notes explain iCloud two-device flow and provide subscription product IDs.
 - [x] GitHub Pages legal URLs are configured.

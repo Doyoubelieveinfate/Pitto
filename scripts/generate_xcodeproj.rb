@@ -136,6 +136,8 @@ def configure_common(target)
     settings["DEVELOPMENT_TEAM"] = "YCWQR39M6L"
     settings["CODE_SIGN_STYLE"] = "Automatic"
     settings["ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS"] = "YES"
+    settings["CURRENT_PROJECT_VERSION"] = "4"
+    settings["MARKETING_VERSION"] = "1.0"
   end
 end
 
@@ -147,8 +149,6 @@ app_target.build_configurations.each do |config|
   settings["INFOPLIST_FILE"] = "PittoApp/Info.plist"
   settings["CODE_SIGN_ENTITLEMENTS"] = "PittoApp/Pitto.entitlements"
   settings["ASSETCATALOG_COMPILER_APPICON_NAME"] = "AppIcon"
-  settings["CURRENT_PROJECT_VERSION"] = "1"
-  settings["MARKETING_VERSION"] = "1.0"
   settings["PRODUCT_NAME"] = "Pitto"
   settings["GENERATE_INFOPLIST_FILE"] = "NO"
   settings["SUPPORTED_PLATFORMS"] = "iphoneos iphonesimulator"

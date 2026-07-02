@@ -1,4 +1,3 @@
-import AppTrackingTransparency
 import SwiftData
 import SwiftUI
 
@@ -15,7 +14,6 @@ struct SettingsView: View {
     @AppStorage("partnerEmoji") private var partnerEmoji = "💞"
     @AppStorage("activePlan") private var activePlanRaw = PittoPlan.free.rawValue
     @AppStorage("notificationsEnabled") private var notificationsEnabled = false
-    @AppStorage("trackingPromptShown") private var trackingPromptShown = false
 
     @State private var showingDeleteConfirmation = false
 
@@ -96,10 +94,6 @@ struct SettingsView: View {
                             }
                         }
                     }
-                Button("広告のトラッキング許可を確認") {
-                    requestTrackingIfNeeded()
-                }
-                .disabled(trackingPromptShown)
             }
 
             Section("安全と審査対応") {
@@ -123,11 +117,6 @@ struct SettingsView: View {
         } message: {
             Text("端末内データを削除し、CloudKit側の削除は次回同期キューで処理します。")
         }
-    }
-
-    private func requestTrackingIfNeeded() {
-        trackingPromptShown = true
-        ATTrackingManager.requestTrackingAuthorization { _ in }
     }
 
     private func deleteAccountData() {

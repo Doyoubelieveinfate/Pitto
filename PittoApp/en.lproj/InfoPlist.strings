@@ -2,5 +2,3 @@
 "NSCameraUsageDescription" = "Pitto uses the camera to capture photos you send to your pair.";
 "NSPhotoLibraryAddUsageDescription" = "Pitto saves received photos to your photo library when you choose Save.";
 "NSPhotoLibraryUsageDescription" = "Pitto lets you choose photos when the camera is unavailable.";
-"NSUserTrackingUsageDescription" = "Pitto uses this permission to show relevant ads on the free plan. If you decline, non-personalized ads can still appear.";
-

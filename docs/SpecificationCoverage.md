@@ -15,8 +15,8 @@ Source: `仕様書_ペア写真ウィジェット_Pitto.md` v1.0, 2026-06-12.
 | F-07 | Nudge notification once per hour | Implemented | Home nudge action, `NotificationCoordinator`, `NudgeRateLimiter` unit test. |
 | F-08 | Anniversary/day count | Implemented | `AnniversarySettingsView`, widget snapshot support. |
 | F-09 | Widget customization | Implemented | `ThemeGalleryView`, free/Plus locks, widget snapshot frame name. |
-| F-10 | Subscription paywall | Implemented boundary | `SubscriptionStoreView`, product IDs, restore, offer code redemption. Needs App Store Connect products. |
-| F-11 | Ads | Implemented placement + SDK boundary | Free history native slot, daily/rewarded unit IDs, ATT prompt, Plus skip path. Final AdMob app IDs remain account-side setup. |
+| F-10 | Subscription paywall | Implemented and App Store Connect configured | `SubscriptionStoreView`, product IDs, restore, offer code redemption. App Store Connect products `pitto.plus.monthly` and `pitto.plus.yearly` are created, priced, and included in the review draft. Launch build does not claim an introductory offer. |
+| F-11 | Ads | Implemented placement + SDK boundary | Free history native slot, daily/rewarded entry point, Plus skip path. Launch build does not link AdMob or request ATT; final AdMob app/ad unit IDs remain account-side setup if ads are enabled later. |
 | F-12 | Report, block, unlink, delete account/data | Implemented local + queue boundary | `PhotoDetailView` report/delete, `SettingsView` block/unpair/account delete. CloudKit remote deletion requires signed container verification. |
 | F-13 | Monthly pair report | Implemented | `MonthlyReportView`, share text/card UI, `MonthlyPairReport` unit test. |
 | F-14 | 2-second video / Live Photo | Implemented for 2-second video, Live Photo boundary documented | `TwoSecondVideoCaptureView`, `PhotoStore.saveVideo`, `VideoPolicy`. Live Photo capture remains device/API verification. |
@@ -42,16 +42,19 @@ Source: `仕様書_ペア写真ウィジェット_Pitto.md` v1.0, 2026-06-12.
 
 ## Local Test Evidence
 
-- Debug Simulator build: passing, warnings 0.
+- Debug Simulator tests: passing.
+- Unit tests: 10/10 passed.
+- UI scenario tests: 5/5 passed.
 - Unit/UI scenario tests cover business rules, widget snapshots, onboarding, camera/edit/send/history/settings, pair invite, paywall entry, group management, and monthly report.
 
 ## Remaining Account-Side Completion
 
 These items cannot be completed from an unsigned local Simulator alone:
 
-- Apple Developer Team signing and production entitlements.
+- Production App Store signing, export, and upload are complete for build 4.
 - CloudKit CKShare flow on two iCloud-signed-in devices.
 - Widget update timing on the receiver device.
-- StoreKit products/trials/offer codes in App Store Connect Sandbox.
-- AdMob production app and ad unit IDs.
-- Final App Store Connect screenshots and submit action.
+- StoreKit Sandbox purchase/renew/cancel/restore verification.
+- Optional introductory offers / offer codes after App Store Connect enables the desired offer setup for the reviewed subscription group.
+- AdMob production app and ad unit IDs if ads are enabled in a later build.
+- Final App Store Connect submit action.

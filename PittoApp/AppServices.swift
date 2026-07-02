@@ -1,4 +1,3 @@
-import AppTrackingTransparency
 import AVFoundation
 import CloudKit
 import CoreImage.CIFilterBuiltins

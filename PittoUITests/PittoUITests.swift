@@ -77,4 +77,23 @@ final class PittoUITests: XCTestCase {
         app.buttons["今月のふたりレポ"].tap()
         XCTAssertTrue(app.staticTexts["今月のふたりレポ"].waitForExistence(timeout: 5))
     }
+
+    func testScreenshotLaunchArgumentsOpenExpectedSurfaces() {
+        var app = XCUIApplication()
+        app.launchArguments = ["-UITestReset", "-UITestOnboarded", "-ScreenshotHistory"]
+        app.launch()
+        XCTAssertTrue(app.staticTexts["履歴"].waitForExistence(timeout: 5))
+        app.terminate()
+
+        app = XCUIApplication()
+        app.launchArguments = ["-UITestReset", "-UITestOnboarded", "-ScreenshotPaywall"]
+        app.launch()
+        XCTAssertTrue(app.staticTexts["Pitto Plus"].waitForExistence(timeout: 5))
+        app.terminate()
+
+        app = XCUIApplication()
+        app.launchArguments = ["-UITestReset", "-UITestOnboarded", "-ScreenshotPairSetup"]
+        app.launch()
+        XCTAssertTrue(app.staticTexts["ペア設定"].waitForExistence(timeout: 5))
+    }
 }

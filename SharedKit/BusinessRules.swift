@@ -23,9 +23,9 @@ enum PittoPlan: String, CaseIterable, Identifiable {
         case .free:
             "Free"
         case .plusMonthly:
-            "Monthly"
+            "月額プラン"
         case .plusYearly:
-            "Yearly"
+            "年額プラン"
         }
     }
 

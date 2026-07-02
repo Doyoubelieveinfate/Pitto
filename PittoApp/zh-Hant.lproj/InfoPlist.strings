@@ -2,5 +2,3 @@
 "NSCameraUsageDescription" = "Pitto 會使用相機拍攝要傳給配對對象的照片。";
 "NSPhotoLibraryAddUsageDescription" = "當你選擇儲存時，Pitto 會將收到的照片加入照片圖庫。";
 "NSPhotoLibraryUsageDescription" = "無法使用相機時，Pitto 可讓你選擇照片傳送。";
-"NSUserTrackingUsageDescription" = "Pitto 會使用此權限在免費方案中顯示合適的廣告。若拒絕，仍可能顯示非個人化廣告。";
-
