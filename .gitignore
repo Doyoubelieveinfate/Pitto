@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# Build products
+DerivedData/
+build/
+*.ipa
+*.dSYM/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Local Codex/XcodeBuildMCP/Serena state
+.xcodebuildmcp/
+.serena/
+
